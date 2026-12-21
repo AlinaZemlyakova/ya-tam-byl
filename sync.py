@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Pull new channel posts onto the map and keep a photo next to each note.
 
-Existing places keep their coordinates and wording. A new post with a 📌
-becomes a place, or another visit if that spot is already on the map.
+A new post with a 📌 becomes a place, or another visit if that spot is
+already on the map. Coordinates come from the Yandex link in the post.
 """
 
 import json
@@ -26,16 +26,49 @@ CITY_BY_TAG = {
     "карелия": "Карелия",
     "сочи": "Сочи",
 }
+CITY_BOUNDS = {
+    "Москва": (55.4, 56.1, 36.8, 38.0),
+    "Подмосковье": (54.2, 56.9, 35.1, 40.3),
+    "Санкт-Петербург": (59.6, 60.3, 29.4, 30.8),
+    "Сочи": (43.3, 44.0, 39.0, 40.5),
+    "Карелия": (60.5, 62.5, 29.5, 35.0),
+}
 _last_geo = 0.0
+_maps_cache = {}
+MAPS_URL = re.compile(
+    r"https?://(?:www\.)?(?:[\w.-]*yandex\.[^/\s\"']+/maps|maps\.yandex\.[^/\s\"']+)\S*",
+    re.I,
+)
+BROWSER_UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/128.0.0.0 Safari/537.36"
 
 
-def fetch(url):
-    request = urllib.request.Request(url, headers={"User-Agent": UA})
+def fetch(url, ua=None):
+    request = urllib.request.Request(url, headers={"User-Agent": ua or UA})
     with urllib.request.urlopen(request, timeout=30) as response:
         return response.read()
 
 
+def maps_url_in(text):
+    match = MAPS_URL.search(text or "")
+    if not match:
+        return ""
+    return match.group(0).rstrip(").,;>]\"'")
+
+
 def html_text(fragment):
+    def keep_maps_href(match):
+        href = unescape(match.group(1) or match.group(2) or "").strip()
+        label = re.sub(r"<[^>]+>", "", match.group(3) or "")
+        label = unescape(label).replace("\xa0", " ").strip()
+        if maps_url_in(href) and href not in label:
+            return f"{label} {href}".strip()
+        return label
+
+    fragment = re.sub(
+        r"""(?is)<a\b[^>]*href\s*=\s*(?:"([^"]*)"|'([^']*)')[^>]*>(.*?)</a>""",
+        keep_maps_href,
+        fragment,
+    )
     fragment = re.sub(r"(?i)<br\s*/?>", "\n", fragment)
     fragment = re.sub(r"<[^>]+>", "", fragment)
     fragment = unescape(fragment)
@@ -99,6 +132,7 @@ def coords_from_url(url):
         (r"[?&]ll=(-?\d+\.\d+),(-?\d+\.\d+)", True),
         (r"[?&]pt=(-?\d+\.\d+),(-?\d+\.\d+)", True),
         (r"[?&]sll=(-?\d+\.\d+),(-?\d+\.\d+)", True),
+        (r"whatshere(?:\[|%5B)point(?:\]|%5D)=(-?\d+\.\d+),(-?\d+\.\d+)", True),
     )
     for pattern, lon_first in patterns:
         match = re.search(pattern, url or "")
@@ -107,6 +141,29 @@ def coords_from_url(url):
         a, b = float(match.group(1)), float(match.group(2))
         return (b, a) if lon_first else (a, b)
     return None
+
+
+def coords_from_maps(url):
+    point = coords_from_url(url)
+    if point:
+        return point
+    if "/org/" not in (url or ""):
+        return None
+    if url in _maps_cache:
+        return _maps_cache[url]
+    point = None
+    try:
+        html = fetch(url, ua=BROWSER_UA).decode("utf-8", "replace")
+        match = re.search(r'\bcoordinates="(-?\d+(?:\.\d+)?),(-?\d+(?:\.\d+)?)"', html)
+        if match:
+            lon, lat = float(match.group(1)), float(match.group(2))
+            if -90 <= lat <= 90 and -180 <= lon <= 180:
+                point = (lat, lon)
+    except Exception as error:
+        print(f"яндекс не открылся: {error}")
+    _maps_cache[url] = point
+    time.sleep(0.35)
+    return point
 
 
 def geocode(query):
@@ -147,15 +204,20 @@ def pins(text):
             lines.append(line)
         if not lines:
             continue
-        name = lines[0].strip("«»\"")
-        address = ""
         yandex = ""
-        for line in lines[1:]:
-            if "yandex.ru/maps" in line or line.startswith("http"):
-                yandex = line.split()[0]
-                break
-            if not address:
-                address = line
+        cleaned = []
+        for line in lines:
+            url = maps_url_in(line)
+            if url and not yandex:
+                yandex = url
+            line = MAPS_URL.sub("", line)
+            line = re.sub(r"https?://\S+", "", line).strip(" \t-–—")
+            if line:
+                cleaned.append(line)
+        if not cleaned:
+            continue
+        name = cleaned[0].strip("«»\"")
+        address = cleaned[1] if len(cleaned) > 1 else ""
         if name:
             found.append({"name": name[:120], "address": address[:180], "yandex": yandex[:400]})
     return found
@@ -212,8 +274,8 @@ def simplify_address(address):
     return re.sub(r"\s+", " ", text).strip(" ,")
 
 
-def locate(pin):
-    point = coords_from_url(pin.get("yandex"))
+def locate(pin, city=""):
+    point = coords_from_maps(pin.get("yandex"))
     if point:
         return point
     address = simplify_address(pin.get("address"))
@@ -222,9 +284,9 @@ def locate(pin):
     if name and address:
         queries.append(f"{name}, {address}")
     if address:
-        queries.append(address)
-    if name:
-        queries.append(name)
+        queries.append(address if not city or city in address else f"{address}, {city}")
+    if name and city:
+        queries.append(f"{name}, {city}")
     seen = set()
     for query in queries:
         if not query or query in seen:
@@ -234,19 +296,6 @@ def locate(pin):
         if point:
             return point
     return None
-
-
-def verdict_of(text):
-    low = text.lower()
-    if re.search(r"смешанн\w* чувств", low):
-        return "mixed"
-    bad = re.search(r"не понравил|разочаров|ужасн|больше не пойду|не зашло|(?<!\w)плох(?:о|ая|ое|ие|ой)\b", low)
-    good = re.search(r"понравил|восторг|люблю|вкусно|красив|рекомендую|зашло|хочется вернуться", low)
-    if bad and good:
-        return "mixed"
-    if bad:
-        return "dislike"
-    return "like"
 
 
 def visited_on(text, fallback):
@@ -349,11 +398,6 @@ def rollup(place):
     place["summary"] = latest.get("summary") or place.get("summary") or ""
     if latest.get("image"):
         place["image"] = latest["image"]
-    kinds = {item.get("verdict") for item in visits if item.get("verdict")}
-    if len(kinds) == 1:
-        place["verdict"] = next(iter(kinds))
-    elif len(kinds) > 1:
-        place["verdict"] = "mixed"
 
 
 def attach_images(places, messages):
@@ -396,12 +440,12 @@ def add_new(places, messages):
         if not found or len(text) < 40:
             continue
         summary = blurb(text) or "Новый пост в канале."
-        verdict = verdict_of(text)
         when = visited_on(text, message["date"])
         image = save_photo(msgid, message["photo"])
         url = f"https://t.me/ya_tam_byl/{msgid}"
+        city = city_of(text, "")
         for index, pin in enumerate(found):
-            point = locate(pin)
+            point = locate(pin, city_of(text, pin["address"]) or city)
             if not point:
                 print(f"пропускаю {url}: нет координат для «{pin['name']}»")
                 continue
@@ -409,7 +453,6 @@ def add_new(places, messages):
                 "post": url,
                 "summary": summary,
                 "visited": when,
-                "verdict": verdict,
             }
             if image:
                 visit["image"] = image
@@ -431,7 +474,6 @@ def add_new(places, messages):
                 "id": ident,
                 "name": pin["name"],
                 "status": "been",
-                "verdict": verdict,
                 "city": city_of(text, pin["address"]),
                 "visited": when,
                 "post": url,
@@ -451,7 +493,84 @@ def add_new(places, messages):
     return added
 
 
+def coords_fit_city(place):
+    bounds = CITY_BOUNDS.get(place.get("city") or "")
+    if not bounds:
+        return True
+    try:
+        lat = float(place.get("lat"))
+        lon = float(place.get("lon"))
+    except (TypeError, ValueError):
+        return False
+    south, north, west, east = bounds
+    return south <= lat <= north and west <= lon <= east
+
+
+def same_maps_link(left, right):
+    def key(url):
+        url = (url or "").split("?", 1)[0].rstrip("/")
+        return url
+
+    return bool(key(left)) and key(left) == key(right)
+
+
+def pin_for_place(place, messages):
+    msgid = post_id(place.get("post"))
+    message = messages.get(msgid) or {}
+    found = pins(message.get("text") or "")
+    wanted = (place.get("name") or "").casefold()
+    wanted_org = org_id(place.get("yandex"))
+    for pin in found:
+        if pin["name"].casefold() == wanted:
+            return pin
+        if wanted_org and org_id(pin.get("yandex")) == wanted_org:
+            return pin
+    if len(found) == 1 and place.get("status") != "wish":
+        return found[0]
+    return None
+
+
+def relocate_existing(places, messages):
+    changed = []
+    for place in places:
+        pin = pin_for_place(place, messages)
+        if not pin or not pin.get("yandex"):
+            continue
+        stored = place.get("yandex") or ""
+        generated = "/maps/?pt=" in stored
+        if (
+            not generated
+            and same_maps_link(stored, pin["yandex"])
+            and coords_fit_city(place)
+        ):
+            continue
+        point = coords_from_maps(pin["yandex"])
+        if not point:
+            continue
+        lat, lon = point
+        yandex = pin["yandex"]
+        if (
+            place.get("lat") == lat
+            and place.get("lon") == lon
+            and place.get("yandex") == yandex
+        ):
+            continue
+        place["lat"] = lat
+        place["lon"] = lon
+        place["yandex"] = yandex
+        changed.append(place.get("name") or place.get("id"))
+    return changed
+
+
+def drop_verdicts(places):
+    for place in places:
+        place.pop("verdict", None)
+        for visit in place.get("visits") or []:
+            visit.pop("verdict", None)
+
+
 def write(places):
+    drop_verdicts(places)
     payload = json.dumps(places, ensure_ascii=False, indent=2)
     PLACES.write_text(payload + "\n", encoding="utf-8")
     JS.write_text("window.PLACES = " + payload + ";\n", encoding="utf-8")
@@ -462,12 +581,16 @@ def main():
     messages = scrape()
     print(f"постов в канале: {len(messages)}")
     photos = attach_images(places, messages)
+    moved = relocate_existing(places, messages)
     added = add_new(places, messages)
     write(places)
     print(f"фото обновлено: {photos}")
+    if moved:
+        print("уточнила координаты:")
+        print("\n".join(moved))
     if added:
         print("\n".join(added))
-    else:
+    elif not moved:
         print("новых мест нет")
 
 

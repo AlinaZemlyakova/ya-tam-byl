@@ -93,20 +93,16 @@ def clean_place(raw):
                 "post": raw.get("post"),
                 "summary": raw.get("summary"),
                 "visited": raw.get("visited"),
-                "verdict": raw.get("verdict") or "like",
             }]
         if len(incoming) > 20:
             raise ValueError("Слишком много постов")
         visits = [clean_visit(item) for item in incoming]
-        verdicts = {item["verdict"] for item in visits}
-        verdict = next(iter(verdicts)) if len(verdicts) == 1 else "mixed"
         latest = sorted(visits, key=lambda item: item.get("visited") or "", reverse=True)[0]
         post = latest.get("post")
         visited = latest.get("visited")
         summary = latest.get("summary") or ""
     else:
         visits = []
-        verdict = None
         visited = None
         summary = str(raw.get("summary") or "").strip()[:500]
         post = str(raw.get("post") or "").strip()
@@ -117,7 +113,6 @@ def clean_place(raw):
         "id": ident,
         "name": name,
         "status": status,
-        "verdict": verdict,
         "city": str(raw.get("city") or "").strip()[:60],
         "visited": visited,
         "post": post,
@@ -140,9 +135,6 @@ def clean_visit(raw):
         raise ValueError("Ссылка на пост должна начинаться с http")
     if len(post) > 300:
         raise ValueError("Слишком длинная ссылка")
-    verdict = raw.get("verdict")
-    if verdict not in ("like", "dislike", "mixed"):
-        raise ValueError("У каждого поста нужен отзыв")
     summary = str(raw.get("summary") or "").strip()[:500]
     if not post and not summary:
         raise ValueError("У поста нужна ссылка или пара слов")
@@ -151,7 +143,6 @@ def clean_visit(raw):
         "post": post or None,
         "summary": summary,
         "visited": visited,
-        "verdict": verdict,
         "image": clean_image(raw.get("image")),
     }
 

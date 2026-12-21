@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="vendor/leaflet.css">
   <link rel="stylesheet" href="vendor/MarkerCluster.css">
   <link rel="stylesheet" href="vendor/MarkerCluster.Default.css">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=noverdict">
 </head>
 <body>
   <div id="app">
@@ -20,12 +20,10 @@
         <h1>я там был</h1>
         <p class="lede">мёд-пиво пил</p>
         <p id="stats" class="stats"></p>
-        <p id="verdict-stats" class="stats soft"></p>
       </header>
 
       <div class="tools">
         <div class="chips" id="bucket-chips" role="group" aria-label="Где я была"></div>
-        <div class="chips" id="verdict-chips" role="group" aria-label="Отзыв"></div>
         <label class="search">
           <span class="sr">Поиск</span>
           <input id="q" type="search" placeholder="Место, город или слово из отзыва" autocomplete="off">
@@ -47,9 +45,7 @@
     <div id="stage">
       <div id="map" role="application" aria-label="Карта мест"></div>
       <div id="legend">
-        <span><i class="pin pin-like"></i>понравилось</span>
-        <span><i class="pin pin-mixed"></i>смешанно</span>
-        <span><i class="pin pin-dislike"></i>не зашло</span>
+        <span><i class="pin pin-been"></i>была</span>
         <span><i class="pin pin-wish"></i>хочу</span>
       </div>
       <button id="fit" type="button">Все места</button>
@@ -60,7 +56,7 @@
 
   <script src="vendor/leaflet.js"></script>
   <script src="vendor/leaflet.markercluster.js"></script>
-  <script src="places.js"></script>
-  <script src="app.js"></script>
+  <script src="places.js?v=noverdict"></script>
+  <script src="app.js?v=noverdict"></script>
 </body>
 </html>

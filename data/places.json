@@ -3,7 +3,6 @@
     "id": "myakilampi",
     "name": "Озеро Мякилампи",
     "status": "been",
-    "verdict": "like",
     "city": "Карелия",
     "visited": "2026-08-13",
     "post": "https://t.me/ya_tam_byl/62",
@@ -13,14 +12,13 @@
     ],
     "lat": 61.443396,
     "lon": 30.205049,
-    "yandex": "https://yandex.ru/maps/?pt=30.205049,61.443396&z=14&l=map",
+    "yandex": "https://yandex.ru/maps?text=61.443396,30.205049&si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Дорога через Яккиму долгая, зато в награду мшистый лес, брусника и черника.",
     "visits": [
       {
         "post": "https://t.me/ya_tam_byl/62",
         "summary": "Дорога через Яккиму долгая, зато в награду мшистый лес, брусника и черника.",
         "visited": "2026-08-13",
-        "verdict": "like",
         "image": "images/62.jpg"
       }
     ],
@@ -30,7 +28,6 @@
     "id": "amber",
     "name": "Амбер Плаза — Гроубокс Маркет",
     "status": "been",
-    "verdict": "like",
     "city": "Москва",
     "visited": "2026-08-22",
     "post": "https://t.me/ya_tam_byl/74",
@@ -47,7 +44,6 @@
         "post": "https://t.me/ya_tam_byl/74",
         "summary": "Растительный маркет от ростков до деревьев. Людно, но мне приятно смотреть на чужие оранжереи.",
         "visited": "2026-08-22",
-        "verdict": "like",
         "image": "images/74.jpg"
       }
     ],
@@ -57,7 +53,6 @@
     "id": "rockets",
     "name": "Rockets",
     "status": "been",
-    "verdict": "like",
     "city": "Москва",
     "visited": "2026-08-20",
     "post": "https://t.me/ya_tam_byl/80",
@@ -74,7 +69,6 @@
         "post": "https://t.me/ya_tam_byl/80",
         "summary": "Вкусный кофе с лебедями и красивая выпечка, а из окна я смотрела на памятник Тимирязеву. В будни яблоку негде упасть.",
         "visited": "2026-08-20",
-        "verdict": "like",
         "image": "images/80.jpg"
       }
     ],
@@ -84,7 +78,6 @@
     "id": "gorki",
     "name": "Усадьба Горки Ленинские",
     "status": "been",
-    "verdict": "like",
     "city": "Подмосковье",
     "visited": "2026-08-23",
     "post": "https://t.me/ya_tam_byl/84",
@@ -101,7 +94,6 @@
         "post": "https://t.me/ya_tam_byl/84",
         "summary": "Тихие аллеи, пруды и сад. Перед поездкой лучше свериться с афишей — попали на фестиваль местных мастеров.",
         "visited": "2026-08-23",
-        "verdict": "like",
         "image": "images/84.jpg"
       }
     ],
@@ -111,7 +103,6 @@
     "id": "lenin-museum",
     "name": "Музей В. И. Ленина",
     "status": "been",
-    "verdict": "mixed",
     "city": "Подмосковье",
     "visited": "2026-08-23",
     "post": "https://t.me/ya_tam_byl/89",
@@ -128,7 +119,6 @@
         "post": "https://t.me/ya_tam_byl/89",
         "summary": "Снаружи светлый мраморный Парфенон, внутри мрачноватая усыпальница. Зашла с трепетом, вышла со смешанными чувствами.",
         "visited": "2026-08-23",
-        "verdict": "mixed",
         "image": "images/89.jpg"
       }
     ],
@@ -138,7 +128,6 @@
     "id": "kumolanlahti",
     "name": "Залив Кумоланлахти",
     "status": "been",
-    "verdict": "like",
     "city": "Карелия",
     "visited": "2026-08-13",
     "post": "https://t.me/ya_tam_byl/106",
@@ -148,14 +137,13 @@
     ],
     "lat": 61.425319,
     "lon": 30.207253,
-    "yandex": "https://yandex.ru/maps/?pt=30.207253,61.425319&z=13&l=map",
+    "yandex": "https://yandex.ru/maps?ol=geo&text=%D0%B7%D0%B0%D0%BB%D0%B8%D0%B2%20%D0%9A%D1%83%D0%BC%D0%BE%D0%BB%D0%B0%D0%BD%D0%BB%D0%B0%D1%85%D1%82%D0%B8&sll=30.207253,61.425319&sspn=0.010706,0.020122&si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Жили в кемпинге в Ладожских шхерах. На лодке между сосновых скал — для меня это чудо.",
     "visits": [
       {
         "post": "https://t.me/ya_tam_byl/106",
         "summary": "Жили в кемпинге в Ладожских шхерах. На лодке между сосновых скал — для меня это чудо.",
         "visited": "2026-08-13",
-        "verdict": "like",
         "image": "images/106.jpg"
       }
     ],
@@ -165,7 +153,6 @@
     "id": "lumivaara",
     "name": "Кирха в Лумивааре",
     "status": "been",
-    "verdict": "like",
     "city": "Карелия",
     "visited": "2026-08-14",
     "post": "https://t.me/ya_tam_byl/113",
@@ -182,7 +169,6 @@
         "post": "https://t.me/ya_tam_byl/113",
         "summary": "Заброшенная кирха 1935 года в лесу. Первый зал неприглядный, а неф с фресками и колокольня меня приятно удивили.",
         "visited": "2026-08-14",
-        "verdict": "like",
         "image": "images/113.jpg"
       }
     ],
@@ -192,7 +178,6 @@
     "id": "paaso",
     "name": "Городище Паасо",
     "status": "been",
-    "verdict": "like",
     "city": "Карелия",
     "visited": "2026-08-14",
     "post": "https://t.me/ya_tam_byl/123",
@@ -210,7 +195,6 @@
         "post": "https://t.me/ya_tam_byl/123",
         "summary": "Гуляла по деревянным дорожкам среди арт-объектов, сверху вид на Кармаланъярви. В кафе у парка — калитки и гипнотический камыш за верандой.",
         "visited": "2026-08-14",
-        "verdict": "like",
         "image": "images/123.jpg"
       }
     ],
@@ -220,7 +204,6 @@
     "id": "zhelty-dvor",
     "name": "Жёлтый двор",
     "status": "been",
-    "verdict": "like",
     "city": "Санкт-Петербург",
     "visited": "2026-08-09",
     "post": "https://t.me/ya_tam_byl/132",
@@ -237,7 +220,6 @@
         "post": "https://t.me/ya_tam_byl/132",
         "summary": "Камерный книжный про Японию, Китай и Корею. Мне здесь спокойно: цветы, тишина, и продавец помогает выбрать.",
         "visited": "2026-08-09",
-        "verdict": "like",
         "image": "images/132.jpg"
       }
     ],
@@ -247,7 +229,6 @@
     "id": "saint-germain",
     "name": "Дворик Сен-Жермен",
     "status": "been",
-    "verdict": "like",
     "city": "Санкт-Петербург",
     "visited": "2026-08-09",
     "post": "https://t.me/ya_tam_byl/140",
@@ -264,7 +245,6 @@
         "post": "https://t.me/ya_tam_byl/140",
         "summary": "Сад с фонтаном во дворе доходного дома. Половина в лесах, но зелень всё сглаживает. «Я в любви».",
         "visited": "2026-08-09",
-        "verdict": "like",
         "image": "images/140.jpg"
       }
     ],
@@ -274,7 +254,6 @@
     "id": "mushrooms",
     "name": "Грибной лес",
     "status": "been",
-    "verdict": "like",
     "city": "Подмосковье",
     "visited": "2026-08-29",
     "post": "https://t.me/ya_tam_byl/145",
@@ -284,14 +263,13 @@
     ],
     "lat": 56.139742,
     "lon": 37.095767,
-    "yandex": "https://yandex.ru/maps/?pt=37.095767,56.139742&z=15&l=map",
+    "yandex": "https://yandex.ru/maps?whatshere%5Bzoom%5D=19&whatshere%5Bpoint%5D=37.095767,56.139742&si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Мой первый выход за грибами: дождь, оленья кровососка и мокрые кроссовки, но занятие умиротворяющее.",
     "visits": [
       {
         "post": "https://t.me/ya_tam_byl/145",
         "summary": "Мой первый выход за грибами: дождь, оленья кровососка и мокрые кроссовки, но занятие умиротворяющее.",
         "visited": "2026-08-29",
-        "verdict": "like",
         "image": "images/145.jpg"
       }
     ],
@@ -301,7 +279,6 @@
     "id": "vinogradov",
     "name": "Дом купца Виноградова",
     "status": "been",
-    "verdict": "like",
     "city": "Москва",
     "visited": "2026-09-01",
     "post": "https://t.me/ya_tam_byl/152",
@@ -318,7 +295,6 @@
         "post": "https://t.me/ya_tam_byl/152",
         "summary": "Деревянному дому скоро 150 лет, и его отреставрировали. Таганский район я не люблю, а дом — сокровище среди панелек.",
         "visited": "2026-09-01",
-        "verdict": "like",
         "image": "images/152.jpg"
       }
     ],
@@ -328,7 +304,6 @@
     "id": "book-center",
     "name": "Центр книги и графики",
     "status": "been",
-    "verdict": "like",
     "city": "Санкт-Петербург",
     "visited": "2026-08-09",
     "post": "https://t.me/ya_tam_byl/156",
@@ -345,7 +320,6 @@
         "post": "https://t.me/ya_tam_byl/156",
         "summary": "Бывшая типография: двор, скульптуры и внятный дизайн про книгу. Я бы заглядывала сюда за афишей.",
         "visited": "2026-08-09",
-        "verdict": "like",
         "image": "images/156.jpg"
       }
     ],
@@ -355,7 +329,6 @@
     "id": "poryadok-slov",
     "name": "Порядок слов",
     "status": "been",
-    "verdict": "like",
     "city": "Санкт-Петербург",
     "visited": "2026-08-09",
     "post": "https://t.me/ya_tam_byl/160",
@@ -372,7 +345,6 @@
         "post": "https://t.me/ya_tam_byl/160",
         "summary": "Крошечный магазин, который я запомнила: малые издательства, философия, кино и культурология.",
         "visited": "2026-08-09",
-        "verdict": "like",
         "image": "images/160.jpg"
       }
     ],
@@ -382,7 +354,6 @@
     "id": "avrora",
     "name": "Кинотеатр «Аврора»",
     "status": "been",
-    "verdict": "like",
     "city": "Санкт-Петербург",
     "visited": "2026-08-09",
     "post": "https://t.me/ya_tam_byl/164",
@@ -399,7 +370,6 @@
         "post": "https://t.me/ya_tam_byl/164",
         "summary": "Тихий роскошный зал во дворе-колодце на шумном Невском. Мне зашла неоклассика снаружи и модерн внутри.",
         "visited": "2026-08-09",
-        "verdict": "like",
         "image": "images/164.jpg"
       }
     ],
@@ -409,7 +379,6 @@
     "id": "sevkabel-cinema",
     "name": "Летний кинотеатр в Севкабеле",
     "status": "been",
-    "verdict": "like",
     "city": "Санкт-Петербург",
     "visited": "2026-08-09",
     "post": "https://t.me/ya_tam_byl/168",
@@ -419,14 +388,13 @@
     ],
     "lat": 59.922392,
     "lon": 30.245979,
-    "yandex": "https://yandex.ru/maps/?pt=30.245979,59.922392&z=16&l=map",
+    "yandex": "https://yandex.ru/maps?whatshere%5Bzoom%5D=19&whatshere%5Bpoint%5D=30.245979,59.922392&si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Кино с видом на Финский залив. Сам зал атмосферный — задние ряды с креслами-мешками. Фильм под настроение, место нет.",
     "visits": [
       {
         "post": "https://t.me/ya_tam_byl/168",
         "summary": "Кино с видом на Финский залив. Сам зал атмосферный — задние ряды с креслами-мешками. Фильм под настроение, место нет.",
         "visited": "2026-08-09",
-        "verdict": "like",
         "image": "images/168.jpg"
       }
     ],
@@ -436,7 +404,6 @@
     "id": "melikhovo",
     "name": "Мелихово",
     "status": "been",
-    "verdict": "like",
     "city": "Подмосковье",
     "visited": "2026-09-04",
     "post": "https://t.me/ya_tam_byl/172",
@@ -454,7 +421,6 @@
         "post": "https://t.me/ya_tam_byl/172",
         "summary": "Стоит каждого литра бензина: светлое фойе, пруды, сад и быт семьи Чеховых. Я в восхищении от трудолюбия Антона Павловича.",
         "visited": "2026-09-04",
-        "verdict": "like",
         "image": "images/172.jpg"
       }
     ],
@@ -464,7 +430,6 @@
     "id": "melikhovo-riga",
     "name": "Рига в Мелихово",
     "status": "been",
-    "verdict": "like",
     "city": "Подмосковье",
     "visited": "2026-09-04",
     "post": "https://t.me/ya_tam_byl/182",
@@ -481,7 +446,6 @@
         "post": "https://t.me/ya_tam_byl/182",
         "summary": "На выставке «Свадебная лихорадка» брачные объявления вековой давности для меня читаются как современные анкеты.",
         "visited": "2026-09-04",
-        "verdict": "like",
         "image": "images/182.jpg"
       }
     ],
@@ -491,7 +455,6 @@
     "id": "skazka",
     "name": "Лагерь «Сказка»",
     "status": "been",
-    "verdict": "mixed",
     "city": "Подмосковье",
     "visited": "2026-09-05",
     "post": "https://t.me/ya_tam_byl/191",
@@ -508,7 +471,6 @@
         "post": "https://t.me/ya_tam_byl/191",
         "summary": "Одно из самых психоделических мест, где я была: осьминоги и русалки на лепнине. Восторг есть, но вандалы место сильно попортили.",
         "visited": "2026-09-05",
-        "verdict": "mixed",
         "image": "images/191.jpg"
       }
     ],
@@ -518,7 +480,6 @@
     "id": "troitse-vyazniki",
     "name": "Церковь в Троице-Вязниках",
     "status": "been",
-    "verdict": "like",
     "city": "Подмосковье",
     "visited": "2026-09-05",
     "post": "https://t.me/ya_tam_byl/201",
@@ -535,7 +496,6 @@
         "post": "https://t.me/ya_tam_byl/201",
         "summary": "Каменной церкви больше 200 лет. Купола живые, придел зарос, фреска ещё читается. Мне здесь ближе история, чем мусор и граффити.",
         "visited": "2026-09-05",
-        "verdict": "like",
         "image": "images/201.jpg"
       }
     ],
@@ -545,7 +505,6 @@
     "id": "kikino",
     "name": "Церковь Покрова в Кикино",
     "status": "been",
-    "verdict": "like",
     "city": "Подмосковье",
     "visited": "2026-09-06",
     "post": "https://t.me/ya_tam_byl/206",
@@ -562,7 +521,6 @@
         "post": "https://t.me/ya_tam_byl/206",
         "summary": "Храм в лесах, но отец Алексей пустил меня внутрь и рассказал, как его восстанавливают всем миром.",
         "visited": "2026-09-06",
-        "verdict": "like",
         "image": "images/206.jpg"
       }
     ],
@@ -572,7 +530,6 @@
     "id": "vaffel",
     "name": "Vaffel",
     "status": "been",
-    "verdict": "like",
     "city": "Подмосковье",
     "visited": "2026-09-06",
     "post": "https://t.me/ya_tam_byl/208",
@@ -589,7 +546,6 @@
         "post": "https://t.me/ya_tam_byl/208",
         "summary": "Сытные скандинавские вафли и цветочный латте, который захотелось сфотографировать.",
         "visited": "2026-09-06",
-        "verdict": "like",
         "image": "images/208.jpg"
       }
     ],
@@ -599,7 +555,6 @@
     "id": "dmitrov-kremlin",
     "name": "Дмитровский кремль",
     "status": "been",
-    "verdict": "like",
     "city": "Подмосковье",
     "visited": "2026-09-06",
     "post": "https://t.me/ya_tam_byl/208",
@@ -616,7 +571,6 @@
         "post": "https://t.me/ya_tam_byl/208",
         "summary": "Уютный город. Успенский собор, земляные валы, и я в почти детском восторге от луж в резиновых сапогах.",
         "visited": "2026-09-06",
-        "verdict": "like",
         "image": "images/208.jpg"
       }
     ],
@@ -626,7 +580,6 @@
     "id": "firsanovka-flowers",
     "name": "Садовые цветы на Мцыри",
     "status": "been",
-    "verdict": "like",
     "city": "Подмосковье",
     "visited": "2026-09-10",
     "post": "https://t.me/ya_tam_byl/213",
@@ -636,14 +589,13 @@
     ],
     "lat": 55.942119,
     "lon": 37.249621,
-    "yandex": "https://yandex.ru/maps/?pt=37.249621,55.942119&z=16&l=map",
+    "yandex": "https://yandex.ru/maps?text=55.942119,37.249621&si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Георгины с участка, а не из витрины. Срезали при мне, собрали букет, и мы успели поболтать. Теперь за сезонными цветами только сюда.",
     "visits": [
       {
         "post": "https://t.me/ya_tam_byl/213",
         "summary": "Георгины с участка, а не из витрины. Срезали при мне, собрали букет, и мы успели поболтать. Теперь за сезонными цветами только сюда.",
         "visited": "2026-09-10",
-        "verdict": "like",
         "image": "images/213.jpg"
       }
     ],
@@ -653,7 +605,6 @@
     "id": "one-table",
     "name": "One Table",
     "status": "been",
-    "verdict": "like",
     "city": "Москва",
     "visited": "2026-09-13",
     "post": "https://t.me/ya_tam_byl/214",
@@ -670,7 +621,6 @@
         "post": "https://t.me/ya_tam_byl/214",
         "summary": "Если бы Pinterest был помещением, для меня это он. День рождения подруги, флористика и дофаминовые букеты.",
         "visited": "2026-09-13",
-        "verdict": "like",
         "image": "images/214.jpg"
       }
     ],
@@ -680,7 +630,6 @@
     "id": "mmoma",
     "name": "ММОМА на Ермолаевском",
     "status": "been",
-    "verdict": "like",
     "city": "Москва",
     "visited": "2026-09-15",
     "post": "https://t.me/ya_tam_byl/220",
@@ -698,7 +647,6 @@
         "post": "https://t.me/ya_tam_byl/220",
         "summary": "Нужную выставку не нашли, зато бесплатная библиотека по искусству в двух шагах от Патриарших — тихий perfect getaway.",
         "visited": "2026-09-15",
-        "verdict": "like",
         "image": "images/220.jpg"
       }
     ],
@@ -708,7 +656,6 @@
     "id": "dostoevsky-books",
     "name": "Книжный «Достоевский»",
     "status": "been",
-    "verdict": "like",
     "city": "Москва",
     "visited": "2026-09-15",
     "post": "https://t.me/ya_tam_byl/225",
@@ -725,7 +672,6 @@
         "post": "https://t.me/ya_tam_byl/225",
         "summary": "Здесь я могу спокойно выбрать книгу и посидеть с кофе. Сильный исторический раздел и сувениры в виде книжек.",
         "visited": "2026-09-15",
-        "verdict": "like",
         "image": "images/225.jpg"
       }
     ],
@@ -735,7 +681,6 @@
     "id": "olympic-park-msc",
     "name": "Парк Олимпийской деревни",
     "status": "been",
-    "verdict": "like",
     "city": "Москва",
     "visited": "2026-09-20",
     "post": "https://t.me/ya_tam_byl/229",
@@ -752,7 +697,6 @@
         "post": "https://t.me/ya_tam_byl/229",
         "summary": "После реконструкции выглядит современно. Какао в лавке при храме Александра Невского — рекомендую.",
         "visited": "2026-09-20",
-        "verdict": "like",
         "image": "images/229.jpg"
       }
     ],
@@ -762,7 +706,6 @@
     "id": "future-garden",
     "name": "Сад будущего",
     "status": "been",
-    "verdict": "like",
     "city": "Москва",
     "visited": "2026-09-26",
     "post": "https://t.me/ya_tam_byl/232",
@@ -779,7 +722,6 @@
         "post": "https://t.me/ya_tam_byl/232",
         "summary": "Любимый маршрут с подругой: кофе, Леоновский пруд, утки и иногда вёсла на Каменке.",
         "visited": "2026-09-26",
-        "verdict": "like",
         "image": "images/232.jpg"
       }
     ],
@@ -789,7 +731,6 @@
     "id": "yauza",
     "name": "Конный клуб «Яуза»",
     "status": "been",
-    "verdict": "like",
     "city": "Москва",
     "visited": "2026-08-27",
     "post": "https://t.me/ya_tam_byl/240",
@@ -806,7 +747,6 @@
         "post": "https://t.me/ya_tam_byl/240",
         "summary": "Тишина Лосиного острова и персональная тренировка, после которой лошадь ощущается ещё и инструментом. Кор помнит до сих пор.",
         "visited": "2026-08-27",
-        "verdict": "like",
         "image": "images/240.jpg"
       }
     ],
@@ -816,7 +756,6 @@
     "id": "schusev",
     "name": "Музей архитектуры имени Щусева",
     "status": "been",
-    "verdict": "like",
     "city": "Москва",
     "visited": "2026-10-03",
     "post": "https://t.me/ya_tam_byl/242",
@@ -834,7 +773,6 @@
         "post": "https://t.me/ya_tam_byl/242",
         "summary": "Выставка «Фёдор Шехтель» — одна из лучших в этом году. Ушла с тяжёлым сердцем: слишком много зданий осталось на бумаге.",
         "visited": "2026-10-03",
-        "verdict": "like",
         "image": "images/242.jpg"
       }
     ],
@@ -844,7 +782,6 @@
     "id": "bosco",
     "name": "Bosco Cafe",
     "status": "been",
-    "verdict": "like",
     "city": "Москва",
     "visited": "2026-10-03",
     "post": "https://t.me/ya_tam_byl/252",
@@ -861,7 +798,6 @@
         "post": "https://t.me/ya_tam_byl/252",
         "summary": "Веранда у Красной площади, еду выносят всем сразу. Я следила за хлебной корзиной, иначе её уносят воробьи.",
         "visited": "2026-10-03",
-        "verdict": "like",
         "image": "images/252.jpg"
       }
     ],
@@ -871,7 +807,6 @@
     "id": "staro-nikolskoe",
     "name": "Усадьба Старо-Никольское",
     "status": "been",
-    "verdict": "like",
     "city": "Москва",
     "visited": "2026-10-04",
     "post": "https://t.me/ya_tam_byl/255",
@@ -889,7 +824,6 @@
         "post": "https://t.me/ya_tam_byl/255",
         "summary": "Особняк восстановили после пожара, внутри музей КПК Китая. Рядом парк и церковь, где я встретила ласковую трёхцветную кошку.",
         "visited": "2026-10-04",
-        "verdict": "like",
         "image": "images/255.jpg"
       }
     ],
@@ -899,7 +833,6 @@
     "id": "zarechye",
     "name": "Заречье",
     "status": "been",
-    "verdict": "like",
     "city": "Москва",
     "visited": "2026-10-04",
     "post": "https://t.me/ya_tam_byl/255",
@@ -916,7 +849,6 @@
         "post": "https://t.me/ya_tam_byl/255",
         "summary": "Дикий берег Десны и две ротонды на острове. Для меня это готовые декорации для свиданий александровской эпохи.",
         "visited": "2026-10-04",
-        "verdict": "like",
         "image": "images/255.jpg"
       }
     ],
@@ -926,7 +858,6 @@
     "id": "rastus",
     "name": "RastuS",
     "status": "been",
-    "verdict": "dislike",
     "city": "Москва",
     "visited": "2026-10-04",
     "post": "https://t.me/ya_tam_byl/262",
@@ -943,7 +874,6 @@
         "post": "https://t.me/ya_tam_byl/262",
         "summary": "Сказочный интерьер на пятёрку, сервис плохой: еды нет, на вопросы не отвечают. Ничего так и не попробовала.",
         "visited": "2026-10-04",
-        "verdict": "dislike",
         "image": "images/262.jpg"
       }
     ],
@@ -953,7 +883,6 @@
     "id": "gum",
     "name": "ГУМ — «Яркий фотомаркет»",
     "status": "been",
-    "verdict": "like",
     "city": "Москва",
     "visited": "2026-10-06",
     "post": "https://t.me/ya_tam_byl/267",
@@ -970,7 +899,6 @@
         "post": "https://t.me/ya_tam_byl/267",
         "summary": "Была на открытии фотовыставки студентов Амлаб, среди работ — снимок подруги. Смотреть лучше вживую, на 3-м этаже.",
         "visited": "2026-10-06",
-        "verdict": "like",
         "image": "images/267.jpg"
       }
     ],
@@ -980,7 +908,6 @@
     "id": "central-bistro",
     "name": "Central Bistro",
     "status": "been",
-    "verdict": "like",
     "city": "Сочи",
     "visited": "2026-10-11",
     "post": "https://t.me/ya_tam_byl/272",
@@ -997,7 +924,6 @@
         "post": "https://t.me/ya_tam_byl/272",
         "summary": "Завтрак в тихом переулке в центре, вкусно и красиво, ещё и жетон на фотобудку. Кафе украло сердечко.",
         "visited": "2026-10-11",
-        "verdict": "like",
         "image": "images/272.jpg"
       }
     ],
@@ -1007,7 +933,6 @@
     "id": "villa-vera",
     "name": "Вилла «Вера»",
     "status": "been",
-    "verdict": "like",
     "city": "Сочи",
     "visited": "2026-10-11",
     "post": "https://t.me/ya_tam_byl/277",
@@ -1024,7 +949,6 @@
         "post": "https://t.me/ya_tam_byl/277",
         "summary": "Дача Мамонтовых в сосновом бору. Ворота закрыты, внутрь не попали, но здание живое и не разваливается.",
         "visited": "2026-10-11",
-        "verdict": "like",
         "image": "images/277.jpg"
       }
     ],
@@ -1034,7 +958,6 @@
     "id": "dendrarium",
     "name": "Сочинский дендрарий",
     "status": "been",
-    "verdict": "like",
     "city": "Сочи",
     "visited": "2026-10-11",
     "post": "https://t.me/ya_tam_byl/281",
@@ -1051,7 +974,6 @@
         "post": "https://t.me/ya_tam_byl/281",
         "summary": "Один из первых в личном топе садов: континенты растений, террасы, павлины и вид на море. Еду и воду брать с собой.",
         "visited": "2026-10-11",
-        "verdict": "like",
         "image": "images/281.jpg"
       }
     ],
@@ -1061,7 +983,6 @@
     "id": "roza-pik",
     "name": "Роза Пик",
     "status": "been",
-    "verdict": "like",
     "city": "Сочи",
     "visited": "2026-10-12",
     "post": "https://t.me/ya_tam_byl/291",
@@ -1078,7 +999,6 @@
         "post": "https://t.me/ya_tam_byl/291",
         "summary": "Море, снег на скалах и рыжий октябрьский лес в одной панораме. Единственный минус — поздно вышли, водопады уже закрывались.",
         "visited": "2026-10-12",
-        "verdict": "like",
         "image": "images/291.jpg"
       }
     ],
@@ -1088,7 +1008,6 @@
     "id": "surf",
     "name": "Surf Coffee в Олимпийской деревне",
     "status": "been",
-    "verdict": "like",
     "city": "Сочи",
     "visited": "2026-10-12",
     "post": "https://t.me/ya_tam_byl/301",
@@ -1105,7 +1024,6 @@
         "post": "https://t.me/ya_tam_byl/301",
         "summary": "Чай с миндальным пирогом после вершины. Серфов вокруг слишком много, но мне здесь вкусно, красиво, и бонусы правда работают.",
         "visited": "2026-10-12",
-        "verdict": "like",
         "image": "images/301.jpg"
       }
     ],
@@ -1115,7 +1033,6 @@
     "id": "sirius",
     "name": "Сириус",
     "status": "been",
-    "verdict": "like",
     "city": "Сочи",
     "visited": "2026-10-13",
     "post": "https://t.me/ya_tam_byl/308",
@@ -1132,7 +1049,6 @@
         "post": "https://t.me/ya_tam_byl/308",
         "summary": "Весь посёлок на велосипеде: Фишт, набережная, университет. От дождя спрятались в бесплатном коворкинге VK.",
         "visited": "2026-10-13",
-        "verdict": "like",
         "image": "images/308.jpg"
       }
     ],
@@ -1142,7 +1058,6 @@
     "id": "sorrento",
     "name": "Сорренто",
     "status": "been",
-    "verdict": "like",
     "city": "Сочи",
     "visited": "2026-10-13",
     "post": "https://t.me/ya_tam_byl/312",
@@ -1159,7 +1074,6 @@
         "post": "https://t.me/ya_tam_byl/312",
         "summary": "После велодня — веранда на первой линии, лимончелло и паста, которую лепят сами. Сюда хочется вернуться.",
         "visited": "2026-10-13",
-        "verdict": "like",
         "image": "images/312.jpg"
       }
     ],
@@ -1169,7 +1083,6 @@
     "id": "priyut-vetrov",
     "name": "Приют ветров",
     "status": "been",
-    "verdict": "like",
     "city": "Сочи",
     "visited": "2026-10-14",
     "post": "https://t.me/ya_tam_byl/316",
@@ -1186,7 +1099,6 @@
         "post": "https://t.me/ya_tam_byl/316",
         "summary": "Канатка Газпрома. Виды как с Розы Пик, только в дымке, и на станции я очень вовремя нашла лавочки и роллы.",
         "visited": "2026-10-14",
-        "verdict": "like",
         "image": "images/316.jpg"
       }
     ],
@@ -1196,7 +1108,6 @@
     "id": "pikhtovy",
     "name": "Пихтовый",
     "status": "been",
-    "verdict": "like",
     "city": "Сочи",
     "visited": "2026-10-14",
     "post": "https://t.me/ya_tam_byl/316",
@@ -1213,7 +1124,6 @@
         "post": "https://t.me/ya_tam_byl/316",
         "summary": "Ниже Приюта ветров, но мне здесь не менее красиво. Канатка идёт над горной Олимпийской деревней, где тренируются лыжники.",
         "visited": "2026-10-14",
-        "verdict": "like",
         "image": "images/316.jpg"
       }
     ],
@@ -1223,7 +1133,6 @@
     "id": "gorky-museum-wish",
     "name": "Особняк Рябушинского",
     "status": "wish",
-    "verdict": null,
     "city": "Москва",
     "visited": null,
     "post": "https://t.me/ya_tam_byl/242",
@@ -1242,7 +1151,6 @@
     "id": "zotov",
     "name": "Центр Зотов — «Дом 21»",
     "status": "been",
-    "verdict": "mixed",
     "city": "Москва",
     "visited": "2026-08-19",
     "post": "https://t.me/ya_tam_byl/96",
@@ -1251,7 +1159,6 @@
         "post": "https://t.me/ya_tam_byl/96",
         "summary": "Экспозиция про авангард на Мясницкой, 21 выстроена как комнаты дома — это зашло. Ольфакторная часть почти не сработала.",
         "visited": "2026-08-19",
-        "verdict": "mixed",
         "image": "images/96.jpg"
       }
     ],
@@ -1270,7 +1177,6 @@
     "id": "p-336",
     "name": "Орлиные скалы",
     "status": "been",
-    "verdict": "like",
     "city": "Сочи",
     "visited": "2026-10-17",
     "post": "https://t.me/ya_tam_byl/336",
@@ -1279,7 +1185,6 @@
         "post": "https://t.me/ya_tam_byl/336",
         "summary": "Последний день в Сочи мы поднялись на Орлиные скалы. Подъём крутой, зато сверху смотровые на Агурские водопады, статуя Прометея и вид на гору Ахун и море.",
         "visited": "2026-10-17",
-        "verdict": "like",
         "image": "images/336.jpg"
       }
     ],
@@ -1297,7 +1202,6 @@
     "id": "p-326",
     "name": "Дача И. В. Сталина",
     "status": "been",
-    "verdict": "mixed",
     "city": "Сочи",
     "visited": "2026-10-15",
     "post": "https://t.me/ya_tam_byl/326",
@@ -1306,7 +1210,6 @@
         "post": "https://t.me/ya_tam_byl/326",
         "summary": "До дачи в Мацесте мы дошли по тропе здоровья. Снаружи дом скромный, а внутри дерево, хурма во дворе и горный воздух с балконов. От машин у входа у меня смешанные чувства.",
         "visited": "2026-10-15",
-        "verdict": "mixed",
         "image": "images/326.jpg"
       }
     ],
@@ -1325,7 +1228,6 @@
     "id": "p-344",
     "name": "Морпорт Сочи",
     "status": "been",
-    "verdict": "like",
     "city": "Сочи",
     "visited": "2026-10-17",
     "post": "https://t.me/ya_tam_byl/344",
@@ -1334,7 +1236,6 @@
         "post": "https://t.me/ya_tam_byl/344",
         "summary": "Но мало кто был внутри этого здания: со всех сторон он замотан паутиной магазинов и ресторанов. Мы посмотрели исторические интерьеры, причем абсолютно бесплатно, без смс и регистрации.",
         "visited": "2026-10-17",
-        "verdict": "like",
         "image": "images/344.jpg"
       }
     ],
@@ -1352,7 +1253,6 @@
     "id": "p-355",
     "name": "Гало",
     "status": "been",
-    "verdict": "like",
     "city": "",
     "visited": "2026-11-01",
     "post": "https://t.me/ya_tam_byl/355",
@@ -1361,7 +1261,6 @@
         "post": "https://t.me/ya_tam_byl/355",
         "summary": "Меня как любителя советского конструктивизма давно привлекала возможность посетить город, который начал строиться в 1956 году (по инициативе ученых Н. Организаторы называют «Капсулу…» выставкой, но для меня это был настоящий квест по всему городу.",
         "visited": "2026-11-01",
-        "verdict": "like",
         "image": "images/355.jpg"
       }
     ],
@@ -1379,7 +1278,6 @@
     "id": "p-365",
     "name": "Семёнов",
     "status": "been",
-    "verdict": "like",
     "city": "",
     "visited": "2026-11-01",
     "post": "https://t.me/ya_tam_byl/365",
@@ -1388,7 +1286,6 @@
         "post": "https://t.me/ya_tam_byl/365",
         "summary": "Ничто буржуйское нам не чуждо — после выставки пошли жевать рябчиков в кафе «Семёнов».",
         "visited": "2026-11-01",
-        "verdict": "like",
         "image": "images/365.jpg"
       }
     ],
@@ -1406,7 +1303,6 @@
     "id": "p-368",
     "name": "Ривьера",
     "status": "been",
-    "verdict": "like",
     "city": "Сочи",
     "visited": "2026-10-18",
     "post": "https://t.me/ya_tam_byl/368",
@@ -1415,7 +1311,6 @@
         "post": "https://t.me/ya_tam_byl/368",
         "summary": "Перед вылетом впереди был теплый солнечный день, который впору провести у моря. Вот мы и отправились на Ривьеру — открытый пляж недалеко от Морпорта.",
         "visited": "2026-10-18",
-        "verdict": "like",
         "image": "images/368.jpg"
       }
     ],
@@ -1423,8 +1318,8 @@
     "tags": [
       "погулять"
     ],
-    "lat": -31.5,
-    "lon": -55.25,
+    "lat": 43.586635,
+    "lon": 39.712898,
     "yandex": "https://yandex.ru/maps/org/rivyera/4245303302?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Перед вылетом впереди был теплый солнечный день, который впору провести у моря. Вот мы и отправились на Ривьеру — открытый пляж недалеко от Морпорта.",
     "image": "images/368.jpg"
@@ -1433,7 +1328,6 @@
     "id": "p-371",
     "name": "Нарышкинский пруд",
     "status": "been",
-    "verdict": "like",
     "city": "Москва",
     "visited": "2026-10-25",
     "post": "https://t.me/ya_tam_byl/371",
@@ -1442,7 +1336,6 @@
         "post": "https://t.me/ya_tam_byl/371",
         "summary": "Примерно в начале октября стала видеть в рекомендациях Инстаграма Нарышкинский пруд, и все в лучших традициях этой сети. Мои детские годы прошли около Филевского парка, и я любила гулять по нему в тишине, без толп людей вокруг.",
         "visited": "2026-10-25",
-        "verdict": "like",
         "image": "images/371.jpg"
       }
     ],
@@ -1460,7 +1353,6 @@
     "id": "p-374",
     "name": "Государственный академический Большой театр России, Историческая сцена",
     "status": "been",
-    "verdict": "like",
     "city": "Москва",
     "visited": "2026-10-27",
     "post": "https://t.me/ya_tam_byl/374",
@@ -1469,7 +1361,6 @@
         "post": "https://t.me/ya_tam_byl/374",
         "summary": "Здесь стоит сделать оговорку: современное здание, которое мы наблюдаем сейчас на Театральной площади, было возведено по проекту Осипа Бове почти 200 лет назад. Это одна из причин, по которой я снова сюда возвращаюсь.",
         "visited": "2026-10-27",
-        "verdict": "like",
         "image": "images/374.jpg"
       }
     ],
@@ -1487,7 +1378,6 @@
     "id": "p-384",
     "name": "Surf Coffee x Yacht",
     "status": "been",
-    "verdict": "like",
     "city": "Москва",
     "visited": "2026-10-22",
     "post": "https://t.me/ya_tam_byl/384",
@@ -1496,7 +1386,6 @@
         "post": "https://t.me/ya_tam_byl/384",
         "summary": "Хоть канал и пестрит разнообразием локаций от заброшенных церквей до театров, бывают дни, когда я не прыгаю в вулкан.",
         "visited": "2026-10-22",
-        "verdict": "like",
         "image": "images/384.jpg"
       }
     ],
@@ -1514,7 +1403,6 @@
     "id": "p-389",
     "name": "Пицца 22 сантиметра",
     "status": "been",
-    "verdict": "like",
     "city": "Москва",
     "visited": "2026-10-29",
     "post": "https://t.me/ya_tam_byl/389",
@@ -1523,7 +1411,6 @@
         "post": "https://t.me/ya_tam_byl/389",
         "summary": "Еще один дорогой мне человек вырвался из тяжелых рабочих будней, и перед вечерней культурной программой мы пошли ужинать в «Пиццу 22 сантиметра». Мне красиво!",
         "visited": "2026-10-29",
-        "verdict": "like",
         "image": "images/389.jpg"
       }
     ],
@@ -1541,7 +1428,6 @@
     "id": "p-392",
     "name": "Евангелическо-лютеранский кафедральный собор святых Петра и Павла",
     "status": "been",
-    "verdict": "mixed",
     "city": "Москва",
     "visited": "2026-10-29",
     "post": "https://t.me/ya_tam_byl/392",
@@ -1550,7 +1436,6 @@
         "post": "https://t.me/ya_tam_byl/392",
         "summary": "Давно хотела попасть на органный концерт в католическом храме — в последний раз была на таком мероприятии в Калининграде аж в январе 2024 года.",
         "visited": "2026-10-29",
-        "verdict": "mixed",
         "image": "images/392.jpg"
       }
     ],
@@ -1568,7 +1453,6 @@
     "id": "p-404",
     "name": "Публика",
     "status": "been",
-    "verdict": "like",
     "city": "Москва",
     "visited": "2026-10-31",
     "post": "https://t.me/ya_tam_byl/404",
@@ -1577,7 +1461,6 @@
         "post": "https://t.me/ya_tam_byl/404",
         "summary": "Раз мы пришли в мой родной Басманный район, ужин в «Публике» был неизбежен, потому что именно тут подают вкуснейший луковый суп (если кто-то знает еще места, подскажите.",
         "visited": "2026-10-31",
-        "verdict": "like",
         "image": "images/404.jpg"
       }
     ],
@@ -1595,7 +1478,6 @@
     "id": "p-406",
     "name": "Благосфера",
     "status": "been",
-    "verdict": "like",
     "city": "Москва",
     "visited": "2026-11-21",
     "post": "https://t.me/ya_tam_byl/406",
@@ -1604,7 +1486,6 @@
         "post": "https://t.me/ya_tam_byl/406",
         "summary": "Да, свершилось: вчера я была в психиатрической клинике.",
         "visited": "2026-11-21",
-        "verdict": "like",
         "image": "images/406.jpg"
       }
     ],
@@ -1612,9 +1493,9 @@
     "tags": [
       "мероприятие"
     ],
-    "lat": 55.7848981,
-    "lon": 37.5573435,
-    "yandex": "https://yandex.ru/maps/?pt=37.5573435,55.7848981&z=16&l=map",
+    "lat": 55.784647,
+    "lon": 37.557857,
+    "yandex": "https://yandex.ru/maps/org/blagosfera/1789002230?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Да, свершилось: вчера я была в психиатрической клинике.",
     "image": "images/406.jpg"
   },
@@ -1622,7 +1503,6 @@
     "id": "p-415",
     "name": "Культурный центр Зеленоград",
     "status": "been",
-    "verdict": "like",
     "city": "Москва",
     "visited": "2026-11-22",
     "post": "https://t.me/ya_tam_byl/415",
@@ -1631,7 +1511,6 @@
         "post": "https://t.me/ya_tam_byl/415",
         "summary": "После посещения Черноголовки в голове крутилась мысль: так приятно, что местные жители любят свой город и создают интересные арт-проекты, через которые раскрывают историю наукограда.",
         "visited": "2026-11-22",
-        "verdict": "like",
         "image": "images/415.jpg"
       }
     ],
@@ -1639,9 +1518,9 @@
     "tags": [
       "выставка"
     ],
-    "lat": 55.9897406,
-    "lon": 37.2200794,
-    "yandex": "https://yandex.ru/maps/?pt=37.2200794,55.9897406&z=16&l=map",
+    "lat": 55.989646,
+    "lon": 37.220207,
+    "yandex": "https://yandex.ru/maps/org/kulturny_tsentr_zelenograd/1146785990?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "После посещения Черноголовки в голове крутилась мысль: так приятно, что местные жители любят свой город и создают интересные арт-проекты, через которые раскрывают историю наукограда.",
     "image": "images/415.jpg"
   },
@@ -1649,7 +1528,6 @@
     "id": "p-425",
     "name": "Старообрядческое кладбище",
     "status": "been",
-    "verdict": "like",
     "city": "Подмосковье",
     "visited": "2026-11-07",
     "post": "https://t.me/ya_tam_byl/425",
@@ -1658,7 +1536,6 @@
         "post": "https://t.me/ya_tam_byl/425",
         "summary": "Пожалуй, мы спустились на дно воронки эксклюзивности: сегодня для вас обзор на старообрядческое кладбище около города Верея. Это место мы обнаружили в сосновом бору к западу от городской черты.",
         "visited": "2026-11-07",
-        "verdict": "like",
         "image": "images/425.jpg"
       }
     ],
@@ -1666,9 +1543,9 @@
     "tags": [
       "погулять"
     ],
-    "lat": 55.3564029,
-    "lon": 36.167249,
-    "yandex": "https://yandex.ru/maps/?pt=36.167249,55.3564029&z=16&l=map",
+    "lat": 55.356398,
+    "lon": 36.16784,
+    "yandex": "https://yandex.ru/maps/org/staroobryadcheskoye_kladbishche/236744538041?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Пожалуй, мы спустились на дно воронки эксклюзивности: сегодня для вас обзор на старообрядческое кладбище около города Верея. Это место мы обнаружили в сосновом бору к западу от городской черты.",
     "image": "images/425.jpg"
   },
@@ -1676,7 +1553,6 @@
     "id": "p-433",
     "name": "Хочу Пышку",
     "status": "been",
-    "verdict": "like",
     "city": "Москва",
     "visited": "2026-11-25",
     "post": "https://t.me/ya_tam_byl/433",
@@ -1685,7 +1561,6 @@
         "post": "https://t.me/ya_tam_byl/433",
         "summary": "Несмотря на название, в кафе «Хочу Пышку» я ни разу не пробовала пышек.",
         "visited": "2026-11-25",
-        "verdict": "like",
         "image": "images/433.jpg"
       }
     ],
@@ -1693,9 +1568,9 @@
     "tags": [
       "кафе"
     ],
-    "lat": 55.9668244,
-    "lon": 37.1870682,
-    "yandex": "https://yandex.ru/maps/?pt=37.1870682,55.9668244&z=16&l=map",
+    "lat": 55.966917,
+    "lon": 37.187055,
+    "yandex": "https://yandex.ru/maps/org/khochu_pyshku/220060034806?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Несмотря на название, в кафе «Хочу Пышку» я ни разу не пробовала пышек.",
     "image": "images/433.jpg"
   },
@@ -1703,7 +1578,6 @@
     "id": "p-437",
     "name": "Зал церковных соборов Храма Христа Спасителя",
     "status": "been",
-    "verdict": "dislike",
     "city": "Москва",
     "visited": "2026-11-04",
     "post": "https://t.me/ya_tam_byl/437",
@@ -1712,7 +1586,6 @@
         "post": "https://t.me/ya_tam_byl/437",
         "summary": "Есть у нас семейная традиция — на праздники ходить в театр или на концерт. Мы были на концерте «Моцарт «Реквием» и Бетховен «Лунная соната».",
         "visited": "2026-11-04",
-        "verdict": "dislike",
         "image": "images/437.jpg"
       }
     ],
@@ -1720,9 +1593,9 @@
     "tags": [
       "мероприятие"
     ],
-    "lat": 55.7445243,
-    "lon": 37.6055105,
-    "yandex": "https://yandex.ru/maps/?pt=37.6055105,55.7445243&z=16&l=map",
+    "lat": 55.743862,
+    "lon": 37.606769,
+    "yandex": "https://yandex.ru/maps/org/zal_tserkovnykh_soborov_khrama_khrista_spasitelya/1115930233?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Есть у нас семейная традиция — на праздники ходить в театр или на концерт. Мы были на концерте «Моцарт «Реквием» и Бетховен «Лунная соната».",
     "image": "images/437.jpg"
   },
@@ -1730,7 +1603,6 @@
     "id": "p-442-1",
     "name": "Чайка",
     "status": "been",
-    "verdict": "like",
     "city": "Москва",
     "visited": "2026-11-15",
     "post": "https://t.me/ya_tam_byl/442",
@@ -1739,7 +1611,6 @@
         "post": "https://t.me/ya_tam_byl/442",
         "summary": "Люди вокруг активно приобщают меня к спорту (за что большущее вам спасибо). Обзор на новое для меня физкультмероприятие — поход в спортивный бассейн под открытым небом «Чайка».",
         "visited": "2026-11-15",
-        "verdict": "like",
         "image": "images/442.jpg"
       }
     ],
@@ -1748,9 +1619,9 @@
       "спорт",
       "кафе"
     ],
-    "lat": 50.4306968,
-    "lon": 30.3013494,
-    "yandex": "https://yandex.ru/maps/?pt=30.3013494,50.4306968&z=16&l=map",
+    "lat": 55.736476,
+    "lon": 37.596386,
+    "yandex": "https://yandex.ru/maps/org/chayka/1220388460?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Люди вокруг активно приобщают меня к спорту (за что большущее вам спасибо). Обзор на новое для меня физкультмероприятие — поход в спортивный бассейн под открытым небом «Чайка».",
     "image": "images/442.jpg"
   },
@@ -1758,7 +1629,6 @@
     "id": "p-442-2",
     "name": "J’Pan",
     "status": "been",
-    "verdict": "like",
     "city": "Москва",
     "visited": "2026-11-15",
     "post": "https://t.me/ya_tam_byl/442",
@@ -1767,7 +1637,6 @@
         "post": "https://t.me/ya_tam_byl/442",
         "summary": "Люди вокруг активно приобщают меня к спорту (за что большущее вам спасибо). Обзор на новое для меня физкультмероприятие — поход в спортивный бассейн под открытым небом «Чайка».",
         "visited": "2026-11-15",
-        "verdict": "like",
         "image": "images/442.jpg"
       }
     ],
@@ -1776,9 +1645,9 @@
       "спорт",
       "кафе"
     ],
-    "lat": 55.733675,
-    "lon": 37.587526,
-    "yandex": "https://yandex.ru/maps/?pt=37.587526,55.733675&z=16&l=map",
+    "lat": 55.734164,
+    "lon": 37.589075,
+    "yandex": "https://yandex.ru/maps/org/j_pan/72492497106?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Люди вокруг активно приобщают меня к спорту (за что большущее вам спасибо). Обзор на новое для меня физкультмероприятие — поход в спортивный бассейн под открытым небом «Чайка».",
     "image": "images/442.jpg"
   },
@@ -1786,7 +1655,6 @@
     "id": "p-447",
     "name": "Атом",
     "status": "been",
-    "verdict": "like",
     "city": "Москва",
     "visited": "2026-12-05",
     "post": "https://t.me/ya_tam_byl/447",
@@ -1795,7 +1663,6 @@
         "post": "https://t.me/ya_tam_byl/447",
         "summary": "В детстве я застала не лучшие годы ВДНХ (тогда еще ВВЦ) — павильоны были сплошными торговыми точками, изредка попадались странные музеи.",
         "visited": "2026-12-05",
-        "verdict": "like",
         "image": "images/447.jpg"
       }
     ],
@@ -1803,9 +1670,9 @@
     "tags": [
       "музей"
     ],
-    "lat": 47.5645265,
-    "lon": 142.3612588,
-    "yandex": "https://yandex.ru/maps/?pt=142.3612588,47.5645265&z=16&l=map",
+    "lat": 55.832604,
+    "lon": 37.625015,
+    "yandex": "https://yandex.ru/maps/org/atom/72801243895?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "В детстве я застала не лучшие годы ВДНХ (тогда еще ВВЦ) — павильоны были сплошными торговыми точками, изредка попадались странные музеи.",
     "image": "images/447.jpg"
   },
@@ -1813,7 +1680,6 @@
     "id": "p-460",
     "name": "Foto-one",
     "status": "been",
-    "verdict": "like",
     "city": "Москва",
     "visited": "2026-11-11",
     "post": "https://t.me/ya_tam_byl/460",
@@ -1822,7 +1688,6 @@
         "post": "https://t.me/ya_tam_byl/460",
         "summary": "В программу входили сразу 4 выступления: о поиске вдохновения, о работе двух фотографов в команде.",
         "visited": "2026-11-11",
-        "verdict": "like",
         "image": "images/460.jpg"
       }
     ],
@@ -1830,10 +1695,86 @@
     "tags": [
       "мероприятие"
     ],
-    "lat": 59.9621305,
-    "lon": 30.319314,
-    "yandex": "https://yandex.ru/maps/?pt=30.319314,59.9621305&z=16&l=map",
+    "lat": 55.790414,
+    "lon": 37.58694,
+    "yandex": "https://yandex.ru/maps/org/foto_one/164404278541?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "В программу входили сразу 4 выступления: о поиске вдохновения, о работе двух фотографов в команде.",
     "image": "images/460.jpg"
+  },
+  {
+    "id": "p-350",
+    "name": "Lino Caffetteria Морпорт",
+    "status": "been",
+    "city": "Сочи",
+    "visited": "2026-10-18",
+    "post": "https://t.me/ya_tam_byl/350",
+    "visits": [
+      {
+        "post": "https://t.me/ya_tam_byl/350",
+        "summary": "Концепция стара, как мир, — итальянское меню, пицца, домашняя паста, минималистичный нежный интерьер, поэтому я, избалованный житель столицы, перейду сразу к фишкам.",
+        "visited": "2026-10-18",
+        "image": "images/350.jpg"
+      }
+    ],
+    "address": "ул. Войкова, 1, микрорайон Центральный, Сочи",
+    "tags": [
+      "кафе"
+    ],
+    "lat": 43.580541,
+    "lon": 39.719276,
+    "yandex": "https://yandex.ru/maps/org/lino_caffetteria_morport/130840409666?si=bwg3d75hv1mm6uzmzp3ny02p30",
+    "summary": "Концепция стара, как мир, — итальянское меню, пицца, домашняя паста, минималистичный нежный интерьер, поэтому я, избалованный житель столицы, перейду сразу к фишкам.",
+    "image": "images/350.jpg"
+  },
+  {
+    "id": "p-396",
+    "name": "Особняк Н.Д. Стахеева",
+    "status": "been",
+    "city": "Москва",
+    "visited": "2026-10-31",
+    "post": "https://t.me/ya_tam_byl/396",
+    "visits": [
+      {
+        "post": "https://t.me/ya_tam_byl/396",
+        "summary": "В самый таинственный день в году мы с подругой отправились на экскурсию в особняк Стахеева. Неслыханная сумма — миллион рублей (в пересчете на современные рубли — около 10 млрд) — была потрачена на строительство этого особняка.",
+        "visited": "2026-10-31",
+        "image": "images/396.jpg"
+      }
+    ],
+    "address": "Новая Басманная ул., 14, стр. 1, Москва",
+    "tags": [
+      "мероприятие",
+      "музей"
+    ],
+    "lat": 55.769036,
+    "lon": 37.658408,
+    "yandex": "https://yandex.ru/maps/org/osobnyak_n_d_stakheyeva/54404571540?si=bwg3d75hv1mm6uzmzp3ny02p30",
+    "summary": "В самый таинственный день в году мы с подругой отправились на экскурсию в особняк Стахеева. Неслыханная сумма — миллион рублей (в пересчете на современные рубли — около 10 млрд) — была потрачена на строительство этого особняка.",
+    "image": "images/396.jpg"
+  },
+  {
+    "id": "p-457",
+    "name": "Москино Чтиво",
+    "status": "been",
+    "city": "Москва",
+    "visited": "2026-11-29",
+    "post": "https://t.me/ya_tam_byl/457",
+    "visits": [
+      {
+        "post": "https://t.me/ya_tam_byl/457",
+        "summary": "Увы, часть помещения в воскресенье была закрыта под частное мероприятие, люди теснились в пространстве кафе, поэтому пили кофе мы уже не здесь.",
+        "visited": "2026-11-29",
+        "image": "images/457.jpg"
+      }
+    ],
+    "address": "Зубовский бул., 2, стр. 7, Москва",
+    "tags": [
+      "кино"
+    ],
+    "lat": 55.735912,
+    "lon": 37.593975,
+    "yandex": "https://yandex.ru/maps/org/moskino_chtivo/165569482399?si=bwg3d75hv1mm6uzmzp3ny02p30",
+    "summary": "Увы, часть помещения в воскресенье была закрыта под частное мероприятие, люди теснились в пространстве кафе, поэтому пили кофе мы уже не здесь.",
+    "image": "images/457.jpg"
   }
 ]

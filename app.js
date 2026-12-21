@@ -1,5 +1,4 @@
 const MONTHS = ["января", "февраля", "марта", "апреля", "мая", "июня", "июля", "августа", "сентября", "октября", "ноября", "декабря"];
-const VERDICT_LABEL = { like: "Понравилось", dislike: "Не понравилось", mixed: "Смешанно" };
 const OVERLAY_KEY = "yatambyl-overlay-v1";
 const PIN_KEY = "yatambyl-pin";
 
@@ -8,7 +7,6 @@ const state = {
   writable: false,
   selected: null,
   bucket: "all",
-  verdict: null,
   city: "",
   q: "",
   picking: false,
@@ -46,7 +44,6 @@ function emptyDraft() {
     id: "",
     name: "",
     status: "wish",
-    verdict: "like",
     city: "",
     visited: "",
     post: "",
@@ -108,11 +105,6 @@ function visible() {
       if (state.bucket === "been" && place.status !== "been") return false;
       if (state.bucket === "wish" && place.status !== "wish") return false;
       const visits = placeVisits(place);
-      if (state.verdict) {
-        const hit = visits.some((visit) => visit.verdict === state.verdict)
-          || (!visits.length && place.verdict === state.verdict);
-        if (!hit) return false;
-      }
       if (state.city && place.city !== state.city) return false;
       if (!query) return true;
       const blob = [
@@ -134,8 +126,7 @@ function visible() {
 }
 
 function pinKind(place) {
-  if (place.status === "wish") return "wish";
-  return rolledVerdict(place);
+  return place.status === "wish" ? "wish" : "been";
 }
 
 function pinIcon(kind) {
@@ -164,7 +155,7 @@ function el(tag, className, text) {
 }
 
 function emptyVisit() {
-  return { post: "", visited: "", verdict: "like", summary: "" };
+  return { post: "", visited: "", summary: "" };
 }
 
 function normalizeVisit(visit) {
@@ -172,7 +163,6 @@ function normalizeVisit(visit) {
     post: (visit && visit.post) || "",
     summary: (visit && visit.summary) || "",
     visited: (visit && visit.visited) || "",
-    verdict: visit && ["like", "dislike", "mixed"].includes(visit.verdict) ? visit.verdict : "like",
     image: safeImage(visit && visit.image),
   };
 }
@@ -201,7 +191,7 @@ function photoNode(src) {
 function placeVisits(place) {
   if (place && Array.isArray(place.visits) && place.visits.length) return place.visits.map(normalizeVisit);
   if (!place || place.status === "wish") return [];
-  if (place.post || place.summary || place.visited || place.verdict) {
+  if (place.post || place.summary || place.visited) {
     return [normalizeVisit(place)];
   }
   return [];
@@ -211,13 +201,6 @@ function latestVisit(place) {
   const visits = placeVisits(place);
   if (!visits.length) return null;
   return [...visits].sort((a, b) => (b.visited || "").localeCompare(a.visited || ""))[0];
-}
-
-function rolledVerdict(place) {
-  const kinds = [...new Set(placeVisits(place).map((visit) => visit.verdict))];
-  if (kinds.length === 1) return kinds[0];
-  if (kinds.length > 1) return "mixed";
-  return place.verdict || "like";
 }
 
 function placeDate(place) {
@@ -236,11 +219,11 @@ function postLink(url, label) {
 function popupNode(place) {
   const root = el("article", "popup");
   const visits = placeVisits(place);
-  const kind = place.status === "wish" ? "wish" : rolledVerdict(place);
+  const kind = pinKind(place);
   const kicker = el(
     "p",
     `popup-kicker ${kind}`,
-    place.status === "wish" ? "Хочу побывать" : (VERDICT_LABEL[kind] || ""),
+    place.status === "wish" ? "Хочу побывать" : "Была",
   );
   const title = el("h3", "", place.name);
   const when = visits.length > 1
@@ -256,8 +239,8 @@ function popupNode(place) {
   } else {
     visits.forEach((visit, index) => {
       const block = el("div", "popup-visit");
-      const bits = [fmtDate(visit.visited), VERDICT_LABEL[visit.verdict]].filter(Boolean);
-      block.append(el("p", `popup-kicker ${visit.verdict}`, bits.join(" · ") || `Пост ${index + 1}`));
+      const bits = [fmtDate(visit.visited)].filter(Boolean);
+      block.append(el("p", "popup-kicker been", bits.join(" · ") || `Пост ${index + 1}`));
       appendStory(block, visit.summary, visit.image, visit.post, `Пост ${index + 1}`);
       root.append(block);
     });
@@ -286,7 +269,6 @@ function placeToDraft(place) {
     id: place.id,
     name: place.name || "",
     status: place.status || "wish",
-    verdict: place.verdict || "like",
     city: place.city || "",
     visited: place.visited || "",
     post: place.post || "",
@@ -334,7 +316,7 @@ function renderList(list) {
     const body = el("span");
     const visits = placeVisits(place);
     const latest = latestVisit(place);
-    const label = place.status === "wish" ? "хочу побывать" : (VERDICT_LABEL[rolledVerdict(place)] || "");
+    const label = place.status === "wish" ? "хочу побывать" : "";
     const count = visits.length > 1
       ? `${visits.length} ${plural(visits.length, "пост", "поста", "постов")}`
       : "";
@@ -367,11 +349,6 @@ function renderStats() {
   const wish = places.filter((place) => place.status === "wish");
   document.getElementById("stats").textContent =
     `${been.length} ${plural(been.length, "место", "места", "мест")} позади · ${wish.length} в планах`;
-  const like = been.filter((place) => rolledVerdict(place) === "like").length;
-  const dislike = been.filter((place) => rolledVerdict(place) === "dislike").length;
-  const mixed = been.filter((place) => rolledVerdict(place) === "mixed").length;
-  document.getElementById("verdict-stats").textContent =
-    `${like} понравилось · ${dislike} не зашло · ${mixed} смешанно`;
 }
 
 function paintActive() {
@@ -384,9 +361,6 @@ function paintChips() {
   document.querySelectorAll("[data-bucket]").forEach((button) => {
     button.setAttribute("aria-pressed", String(button.dataset.bucket === state.bucket));
   });
-  document.querySelectorAll("[data-verdict]").forEach((button) => {
-    button.setAttribute("aria-pressed", String(button.dataset.verdict === (state.verdict || "")));
-  });
 }
 
 function render() {
@@ -397,7 +371,10 @@ function render() {
   renderList(list);
   renderMarkers(list);
   const dirty = readOverlay();
-  document.getElementById("export").hidden = state.writable || (!dirty.upserts.length && !dirty.deleted.length);
+  const exportButton = document.getElementById("export");
+  if (exportButton) {
+    exportButton.hidden = state.writable || (!dirty.upserts.length && !dirty.deleted.length);
+  }
 }
 
 function fitVisible() {
@@ -434,22 +411,9 @@ function buildChips() {
     button.dataset.bucket = id;
     button.addEventListener("click", () => {
       state.bucket = id;
-      if (id === "wish") state.verdict = null;
       render();
     });
     buckets.append(button);
-  }
-  const verdicts = document.getElementById("verdict-chips");
-  for (const [id, label] of [["like", "Понравилось"], ["dislike", "Не зашло"], ["mixed", "Смешанно"]]) {
-    const button = el("button", "", label);
-    button.type = "button";
-    button.dataset.verdict = id;
-    button.addEventListener("click", () => {
-      state.verdict = state.verdict === id ? null : id;
-      if (state.verdict) state.bucket = state.bucket === "wish" ? "all" : state.bucket;
-      render();
-    });
-    verdicts.append(button);
   }
 }
 
@@ -478,7 +442,6 @@ function readVisitsFromDom() {
   return cards.map((card) => ({
     post: card.querySelector("[data-visit='post']").value,
     visited: card.querySelector("[data-visit='visited']").value,
-    verdict: (card.querySelector("[data-visit='verdict']:checked") || {}).value || "like",
     summary: card.querySelector("[data-visit='summary']").value,
   }));
 }
@@ -518,25 +481,13 @@ function renderVisitEditor() {
     date.dataset.visit = "visited";
     date.type = "date";
     date.value = visit.visited || "";
-    const verdicts = el("div", "verdict-switch");
-    for (const [value, label] of [["like", "Понравилось"], ["mixed", "Смешанно"], ["dislike", "Не понравилось"]]) {
-      const labelNode = el("label");
-      const input = document.createElement("input");
-      input.type = "radio";
-      input.name = `visit-verdict-${index}`;
-      input.value = value;
-      input.dataset.visit = "verdict";
-      input.checked = (visit.verdict || "like") === value;
-      labelNode.append(input, document.createTextNode(` ${label}`));
-      verdicts.append(labelNode);
-    }
     const summaryLabel = el("label", "field", "Коротко");
     summaryLabel.append(summary);
     const postLabel = el("label", "field", "Ссылка на пост");
     postLabel.append(post);
     const dateLabel = el("label", "field", "Дата");
     dateLabel.append(date);
-    card.append(head, summaryLabel, postLabel, dateLabel, verdicts);
+    card.append(head, summaryLabel, postLabel, dateLabel);
     box.append(card);
   });
 }
@@ -639,7 +590,6 @@ function cleanClientPlace(draft) {
     .slice(0, 8);
   if (status === "wish" && !tags.length) tags.push("хочу");
   let visits = [];
-  let verdict = null;
   let post = safeUrl(draft.post || "") || null;
   let visited = null;
   let summary = draft.summary.trim().slice(0, 500);
@@ -650,18 +600,14 @@ function cleanClientPlace(draft) {
     visits = incoming.map((visit) => {
       const link = String(visit.post || "").trim();
       if (link && !/^https?:\/\//.test(link)) throw new Error("Ссылка на пост должна начинаться с https://");
-      if (!["like", "dislike", "mixed"].includes(visit.verdict)) throw new Error("Отметьте, понравилось или нет");
       const note = String(visit.summary || "").trim().slice(0, 500);
       if (!link && !note) throw new Error("У поста нужна ссылка или пара слов");
       return {
         post: link || null,
         summary: note,
         visited: visit.visited ? String(visit.visited).slice(0, 10) : null,
-        verdict: visit.verdict,
       };
     });
-    const kinds = [...new Set(visits.map((visit) => visit.verdict))];
-    verdict = kinds.length === 1 ? kinds[0] : "mixed";
     const latest = [...visits].sort((a, b) => (b.visited || "").localeCompare(a.visited || ""))[0];
     post = latest.post;
     visited = latest.visited;
@@ -671,7 +617,6 @@ function cleanClientPlace(draft) {
     id: draft.id || `p-${Date.now().toString(36)}`,
     name: name.slice(0, 120),
     status,
-    verdict,
     city: draft.city.trim().slice(0, 60),
     visited,
     post,
