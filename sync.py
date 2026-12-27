@@ -26,13 +26,6 @@ CITY_BY_TAG = {
     "карелия": "Карелия",
     "сочи": "Сочи",
 }
-CITY_BOUNDS = {
-    "Москва": (55.4, 56.1, 36.8, 38.0),
-    "Подмосковье": (54.2, 56.9, 35.1, 40.3),
-    "Санкт-Петербург": (59.6, 60.3, 29.4, 30.8),
-    "Сочи": (43.3, 44.0, 39.0, 40.5),
-    "Карелия": (60.5, 62.5, 29.5, 35.0),
-}
 _last_geo = 0.0
 _maps_cache = {}
 MAPS_URL = re.compile(
@@ -126,41 +119,87 @@ def post_id(url):
     return match.group(1) if match else ""
 
 
+def quoted_url(url):
+    parts = urllib.parse.urlsplit(url or "")
+    if not parts.scheme:
+        return url
+    path = urllib.parse.quote(urllib.parse.unquote(parts.path), safe="/%")
+    query = urllib.parse.quote(urllib.parse.unquote(parts.query), safe="=&%")
+    return urllib.parse.urlunsplit((parts.scheme, parts.netloc, path, query, parts.fragment))
+
+
+def valid_point(lat, lon):
+    return -90 <= lat <= 90 and -180 <= lon <= 180
+
+
 def coords_from_url(url):
     patterns = (
         (r"[?&]text=(-?\d+\.\d+),(-?\d+\.\d+)", False),
-        (r"[?&]ll=(-?\d+\.\d+),(-?\d+\.\d+)", True),
-        (r"[?&]pt=(-?\d+\.\d+),(-?\d+\.\d+)", True),
-        (r"[?&]sll=(-?\d+\.\d+),(-?\d+\.\d+)", True),
-        (r"whatshere(?:\[|%5B)point(?:\]|%5D)=(-?\d+\.\d+),(-?\d+\.\d+)", True),
+        (r"[?&]pt=(-?\d+\.\d+)(?:,|%2C)(-?\d+\.\d+)", True),
+        (r"[?&]sll=(-?\d+\.\d+)(?:,|%2C)(-?\d+\.\d+)", True),
+        (r"whatshere(?:\[|%5B)point(?:\]|%5D)=(-?\d+\.\d+)(?:,|%2C)(-?\d+\.\d+)", True),
+        (r"poi(?:\[|%5B)point(?:\]|%5D)=(-?\d+\.\d+)(?:,|%2C)(-?\d+\.\d+)", True),
     )
     for pattern, lon_first in patterns:
-        match = re.search(pattern, url or "")
+        match = re.search(pattern, url or "", re.I)
         if not match:
             continue
         a, b = float(match.group(1)), float(match.group(2))
-        return (b, a) if lon_first else (a, b)
+        point = (b, a) if lon_first else (a, b)
+        if valid_point(*point):
+            return point
     return None
+
+
+def coords_from_html(html):
+    match = re.search(r'\bcoordinates="(-?\d+(?:\.\d+)?),(-?\d+(?:\.\d+)?)"', html or "")
+    if match:
+        lon, lat = float(match.group(1)), float(match.group(2))
+        if valid_point(lat, lon):
+            return (lat, lon)
+    match = re.search(r'"coordinates":\[(-?\d+(?:\.\d+)?),(-?\d+(?:\.\d+)?)\]', html or "")
+    if match:
+        lon, lat = float(match.group(1)), float(match.group(2))
+        if valid_point(lat, lon):
+            return (lat, lon)
+    return None
+
+
+def resolvable_maps_url(url):
+    text = url or ""
+    if "yandex." not in text and "maps.yandex." not in text:
+        return False
+    return any(token in text for token in ("/org/", "/maps/-/", "oid=", "poi%5B", "poi[", "mode=poi"))
+
+
+def fetch_maps(url):
+    request = urllib.request.Request(
+        quoted_url(url),
+        headers={"User-Agent": BROWSER_UA, "Accept-Language": "ru"},
+    )
+    with urllib.request.urlopen(request, timeout=30) as response:
+        return response.geturl(), response.read().decode("utf-8", "replace")
 
 
 def coords_from_maps(url):
     point = coords_from_url(url)
     if point:
         return point
-    if "/org/" not in (url or ""):
+    if not resolvable_maps_url(url):
         return None
     if url in _maps_cache:
         return _maps_cache[url]
     point = None
-    try:
-        html = fetch(url, ua=BROWSER_UA).decode("utf-8", "replace")
-        match = re.search(r'\bcoordinates="(-?\d+(?:\.\d+)?),(-?\d+(?:\.\d+)?)"', html)
-        if match:
-            lon, lat = float(match.group(1)), float(match.group(2))
-            if -90 <= lat <= 90 and -180 <= lon <= 180:
-                point = (lat, lon)
-    except Exception as error:
-        print(f"яндекс не открылся: {error}")
+    for attempt in range(3):
+        try:
+            final, html = fetch_maps(url)
+            point = coords_from_html(html) or coords_from_url(final)
+            if point:
+                break
+            print(f"яндекс без координат: {url}")
+        except Exception as error:
+            print(f"яндекс не открылся: {error}")
+        time.sleep(0.45 * (attempt + 1))
     _maps_cache[url] = point
     time.sleep(0.35)
     return point
@@ -275,9 +314,12 @@ def simplify_address(address):
 
 
 def locate(pin, city=""):
-    point = coords_from_maps(pin.get("yandex"))
+    yandex = pin.get("yandex") or ""
+    point = coords_from_maps(yandex)
     if point:
         return point
+    if yandex:
+        print(f"нет точки в яндекс-ссылке, геокодирую «{pin.get('name')}»")
     address = simplify_address(pin.get("address"))
     name = pin.get("name") or ""
     queries = []
@@ -493,27 +535,6 @@ def add_new(places, messages):
     return added
 
 
-def coords_fit_city(place):
-    bounds = CITY_BOUNDS.get(place.get("city") or "")
-    if not bounds:
-        return True
-    try:
-        lat = float(place.get("lat"))
-        lon = float(place.get("lon"))
-    except (TypeError, ValueError):
-        return False
-    south, north, west, east = bounds
-    return south <= lat <= north and west <= lon <= east
-
-
-def same_maps_link(left, right):
-    def key(url):
-        url = (url or "").split("?", 1)[0].rstrip("/")
-        return url
-
-    return bool(key(left)) and key(left) == key(right)
-
-
 def pin_for_place(place, messages):
     msgid = post_id(place.get("post"))
     message = messages.get(msgid) or {}
@@ -534,26 +555,25 @@ def relocate_existing(places, messages):
     changed = []
     for place in places:
         pin = pin_for_place(place, messages)
-        if not pin or not pin.get("yandex"):
+        yandex = ""
+        if pin and pin.get("yandex"):
+            yandex = pin["yandex"]
+        elif place.get("yandex"):
+            yandex = place["yandex"]
+        if not yandex:
             continue
-        stored = place.get("yandex") or ""
-        generated = "/maps/?pt=" in stored
-        if (
-            not generated
-            and same_maps_link(stored, pin["yandex"])
-            and coords_fit_city(place)
-        ):
-            continue
-        point = coords_from_maps(pin["yandex"])
+        point = coords_from_maps(yandex)
         if not point:
             continue
         lat, lon = point
-        yandex = pin["yandex"]
-        if (
-            place.get("lat") == lat
-            and place.get("lon") == lon
-            and place.get("yandex") == yandex
-        ):
+        try:
+            same_coords = (
+                abs(float(place.get("lat")) - lat) < 1e-7
+                and abs(float(place.get("lon")) - lon) < 1e-7
+            )
+        except (TypeError, ValueError):
+            same_coords = False
+        if same_coords and place.get("yandex") == yandex:
             continue
         place["lat"] = lat
         place["lon"] = lon
