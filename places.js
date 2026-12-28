@@ -1851,5 +1851,30 @@ window.PLACES = [
     "yandex": "https://yandex.ru/maps/-/CXtdeYLY",
     "summary": "Обзоры на Surf Coffee не закончатся, пока я не обойду все точки в Москве (и не только). Приятный бонус: в этом споте есть уникальные спешлы, которых я не видела нигде, даже на сайте Supernova!",
     "image": "images/480.jpg"
+  },
+  {
+    "id": "p-483",
+    "name": "Баночку надо",
+    "status": "been",
+    "city": "Москва",
+    "visited": "2026-12-26",
+    "post": "https://t.me/ya_tam_byl/483",
+    "visits": [
+      {
+        "post": "https://t.me/ya_tam_byl/483",
+        "summary": "Моя подруга А.",
+        "visited": "2026-12-26",
+        "image": "images/483.jpg"
+      }
+    ],
+    "address": "ул. Арбат, 35, Москва",
+    "tags": [
+      "магазин"
+    ],
+    "lat": 55.7491065,
+    "lon": 37.5918152,
+    "yandex": "https://yandex.ru/maps/-/CXtdqL9T",
+    "summary": "Моя подруга А.",
+    "image": "images/483.jpg"
   }
 ];
