@@ -35,7 +35,7 @@ window.PLACES = [
     "tags": [
       "мероприятие"
     ],
-    "yandex": "https://yandex.ru/maps/org/amber_plaza/1084788227",
+    "yandex": "https://yandex.ru/maps/org/amber_plaza/1084788227?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Растительный маркет от ростков до деревьев. Людно, но мне приятно смотреть на чужие оранжереи.",
     "lat": 55.780026,
     "lon": 37.60576,
@@ -60,7 +60,7 @@ window.PLACES = [
     "tags": [
       "кафе"
     ],
-    "yandex": "https://yandex.ru/maps/org/rockets/156945421835",
+    "yandex": "https://yandex.ru/maps/org/rockets/156945421835?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Вкусный кофе с лебедями и красивая выпечка, а из окна я смотрела на памятник Тимирязеву. В будни яблоку негде упасть.",
     "lat": 55.758304,
     "lon": 37.598107,
@@ -85,7 +85,7 @@ window.PLACES = [
     "tags": [
       "погулять"
     ],
-    "yandex": "https://yandex.ru/maps/org/muzey_zapovednik_gorki_leninskiye/145410258070",
+    "yandex": "https://yandex.ru/maps/org/muzey_zapovednik_gorki_leninskiye/145410258070?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Тихие аллеи, пруды и сад. Перед поездкой лучше свериться с афишей — попали на фестиваль местных мастеров.",
     "lat": 55.507989,
     "lon": 37.769005,
@@ -110,7 +110,7 @@ window.PLACES = [
     "tags": [
       "музей"
     ],
-    "yandex": "https://yandex.ru/maps/org/nauchno_kulturny_tsentr_muzey_v_i_lenina/215404765973",
+    "yandex": "https://yandex.ru/maps/org/nauchno_kulturny_tsentr_muzey_v_i_lenina/215404765973?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Снаружи светлый мраморный Парфенон, внутри мрачноватая усыпальница. Зашла с трепетом, вышла со смешанными чувствами.",
     "lat": 55.510261,
     "lon": 37.774828,
@@ -160,7 +160,7 @@ window.PLACES = [
     "tags": [
       "погулять"
     ],
-    "yandex": "https://yandex.ru/maps/org/kirkha/100106361259",
+    "yandex": "https://yandex.ru/maps/org/kirkha/100106361259?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Заброшенная кирха 1935 года в лесу. Первый зал неприглядный, а неф с фресками и колокольня меня приятно удивили.",
     "lat": 61.43303,
     "lon": 30.143027,
@@ -186,7 +186,7 @@ window.PLACES = [
       "погулять",
       "кафе"
     ],
-    "yandex": "https://yandex.ru/maps/org/gorodishche_paaso/86893103555",
+    "yandex": "https://yandex.ru/maps/org/gorodishche_paaso/86893103555?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Гуляла по деревянным дорожкам среди арт-объектов, сверху вид на Кармаланъярви. В кафе у парка — калитки и гипнотический камыш за верандой.",
     "lat": 61.731904,
     "lon": 30.699716,
@@ -211,7 +211,7 @@ window.PLACES = [
     "tags": [
       "книжный"
     ],
-    "yandex": "https://yandex.ru/maps/org/zhelty_dvor/21226418738",
+    "yandex": "https://yandex.ru/maps/org/zhelty_dvor/21226418738?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Камерный книжный про Японию, Китай и Корею. Мне здесь спокойно: цветы, тишина, и продавец помогает выбрать.",
     "lat": 59.937981,
     "lon": 30.355375,
@@ -236,7 +236,7 @@ window.PLACES = [
     "tags": [
       "погулять"
     ],
-    "yandex": "https://yandex.ru/maps/org/dvorik_sen_zhermen/161698255300",
+    "yandex": "https://yandex.ru/maps/org/dvorik_sen_zhermen/161698255300?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Сад с фонтаном во дворе доходного дома. Половина в лесах, но зелень всё сглаживает. «Я в любви».",
     "lat": 59.9376,
     "lon": 30.349548,
@@ -286,7 +286,7 @@ window.PLACES = [
     "tags": [
       "погулять"
     ],
-    "yandex": "https://yandex.ru/maps/org/dom_kuptsa_vinogradova/152002351261",
+    "yandex": "https://yandex.ru/maps/org/dom_kuptsa_vinogradova/152002351261?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Деревянному дому скоро 150 лет, и его отреставрировали. Таганский район я не люблю, а дом — сокровище среди панелек.",
     "lat": 55.729915,
     "lon": 37.662597,
@@ -311,7 +311,7 @@ window.PLACES = [
     "tags": [
       "музей"
     ],
-    "yandex": "https://yandex.ru/maps/org/tsentr_knigi_i_grafiki/231220158436",
+    "yandex": "https://yandex.ru/maps/org/tsentr_knigi_i_grafiki/231220158436?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Бывшая типография: двор, скульптуры и внятный дизайн про книгу. Я бы заглядывала сюда за афишей.",
     "lat": 59.935739,
     "lon": 30.347421,
@@ -336,7 +336,7 @@ window.PLACES = [
     "tags": [
       "книжный"
     ],
-    "yandex": "https://yandex.ru/maps/org/poryadok_slov/1111764538",
+    "yandex": "https://yandex.ru/maps/org/poryadok_slov/1111764538?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Крошечный магазин, который я запомнила: малые издательства, философия, кино и культурология.",
     "lat": 59.936225,
     "lon": 30.343126,
@@ -361,7 +361,7 @@ window.PLACES = [
     "tags": [
       "кино"
     ],
-    "yandex": "https://yandex.ru/maps/org/avrora/1089479202",
+    "yandex": "https://yandex.ru/maps/org/avrora/1089479202?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Тихий роскошный зал во дворе-колодце на шумном Невском. Мне зашла неоклассика снаружи и модерн внутри.",
     "lat": 59.934571,
     "lon": 30.339394,
@@ -412,7 +412,7 @@ window.PLACES = [
       "погулять",
       "музей"
     ],
-    "yandex": "https://yandex.ru/maps/org/gosudarstvenny_literaturno_memorialny_muzey_zapovednik_a_p_chekhova_melikhovo/1808576546",
+    "yandex": "https://yandex.ru/maps/org/gosudarstvenny_literaturno_memorialny_muzey_zapovednik_a_p_chekhova_melikhovo/1808576546?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Стоит каждого литра бензина: светлое фойе, пруды, сад и быт семьи Чеховых. Я в восхищении от трудолюбия Антона Павловича.",
     "lat": 55.114467,
     "lon": 37.647104,
@@ -437,7 +437,7 @@ window.PLACES = [
     "tags": [
       "выставка"
     ],
-    "yandex": "https://yandex.ru/maps/org/riga/85369538939",
+    "yandex": "https://yandex.ru/maps/org/riga/85369538939?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "На выставке «Свадебная лихорадка» брачные объявления вековой давности для меня читаются как современные анкеты.",
     "lat": 55.114813,
     "lon": 37.645141,
@@ -462,7 +462,7 @@ window.PLACES = [
     "tags": [
       "погулять"
     ],
-    "yandex": "https://yandex.ru/maps/org/detskiy_lager_skazka/15798431300",
+    "yandex": "https://yandex.ru/maps/org/detskiy_lager_skazka/15798431300?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Одно из самых психоделических мест, где я была: осьминоги и русалки на лепнине. Восторг есть, но вандалы место сильно попортили.",
     "lat": 56.239513,
     "lon": 37.399375,
@@ -487,7 +487,7 @@ window.PLACES = [
     "tags": [
       "погулять"
     ],
-    "yandex": "https://yandex.ru/maps/org/tserkov_troitsy_zhivonachalnoy_v_troitse_vyaznikakh/1324964862",
+    "yandex": "https://yandex.ru/maps/org/tserkov_troitsy_zhivonachalnoy_v_troitse_vyaznikakh/1324964862?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Каменной церкви больше 200 лет. Купола живые, придел зарос, фреска ещё читается. Мне здесь ближе история, чем мусор и граффити.",
     "lat": 56.612838,
     "lon": 37.511247,
@@ -512,7 +512,7 @@ window.PLACES = [
     "tags": [
       "погулять"
     ],
-    "yandex": "https://yandex.ru/maps/org/tserkov_pokrova_presvyatoy_bogoroditsy_v_kikino/169239258480",
+    "yandex": "https://yandex.ru/maps/org/tserkov_pokrova_presvyatoy_bogoroditsy_v_kikino/169239258480?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Храм в лесах, но отец Алексей пустил меня внутрь и рассказал, как его восстанавливают всем миром.",
     "lat": 56.466504,
     "lon": 37.848199,
@@ -537,7 +537,7 @@ window.PLACES = [
     "tags": [
       "кафе"
     ],
-    "yandex": "https://yandex.ru/maps/org/vaffel/129134968980",
+    "yandex": "https://yandex.ru/maps/org/vaffel/129134968980?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Сытные скандинавские вафли и цветочный латте, который захотелось сфотографировать.",
     "lat": 56.353551,
     "lon": 37.524164,
@@ -562,7 +562,7 @@ window.PLACES = [
     "tags": [
       "погулять"
     ],
-    "yandex": "https://yandex.ru/maps/org/muzey_zapovednik_dmitrovskiy_kreml/1304361788",
+    "yandex": "https://yandex.ru/maps/org/muzey_zapovednik_dmitrovskiy_kreml/1304361788?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Уютный город. Успенский собор, земляные валы, и я в почти детском восторге от луж в резиновых сапогах.",
     "lat": 56.344917,
     "lon": 37.52035,
@@ -612,7 +612,7 @@ window.PLACES = [
     "tags": [
       "мероприятие"
     ],
-    "yandex": "https://yandex.ru/maps/org/one_table/199270055076",
+    "yandex": "https://yandex.ru/maps/org/one_table/199270055076?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Если бы Pinterest был помещением, для меня это он. День рождения подруги, флористика и дофаминовые букеты.",
     "lat": 55.767186,
     "lon": 37.666635,
@@ -638,7 +638,7 @@ window.PLACES = [
       "библиотека",
       "музей"
     ],
-    "yandex": "https://yandex.ru/maps/org/moskovskiy_muzey_sovremennogo_iskusstva_obrazovatelny_tsentr/1106436749",
+    "yandex": "https://yandex.ru/maps/org/moskovskiy_muzey_sovremennogo_iskusstva_obrazovatelny_tsentr/1106436749?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Нужную выставку не нашли, зато бесплатная библиотека по искусству в двух шагах от Патриарших — тихий perfect getaway.",
     "lat": 55.765483,
     "lon": 37.592259,
@@ -663,7 +663,7 @@ window.PLACES = [
     "tags": [
       "книжный"
     ],
-    "yandex": "https://yandex.ru/maps/org/dostoyevskiy/76605831326",
+    "yandex": "https://yandex.ru/maps/org/dostoyevskiy/76605831326?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Здесь я могу спокойно выбрать книгу и посидеть с кофе. Сильный исторический раздел и сувениры в виде книжек.",
     "lat": 55.757854,
     "lon": 37.590885,
@@ -688,7 +688,7 @@ window.PLACES = [
     "tags": [
       "погулять"
     ],
-    "yandex": "https://yandex.ru/maps/org/park_olimpiyskoy_derevni/46397400268",
+    "yandex": "https://yandex.ru/maps/org/park_olimpiyskoy_derevni/46397400268?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "После реконструкции выглядит современно. Какао в лавке при храме Александра Невского — рекомендую.",
     "lat": 55.68003,
     "lon": 37.476837,
@@ -713,7 +713,7 @@ window.PLACES = [
     "tags": [
       "погулять"
     ],
-    "yandex": "https://yandex.ru/maps/org/sad_budushchego/107184980009",
+    "yandex": "https://yandex.ru/maps/org/sad_budushchego/107184980009?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Любимый маршрут с подругой: кофе, Леоновский пруд, утки и иногда вёсла на Каменке.",
     "lat": 55.842184,
     "lon": 37.64062,
@@ -738,7 +738,7 @@ window.PLACES = [
     "tags": [
       "мероприятие"
     ],
-    "yandex": "https://yandex.ru/maps/org/yauza/67675928118",
+    "yandex": "https://yandex.ru/maps/org/yauza/67675928118?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Тишина Лосиного острова и персональная тренировка, после которой лошадь ощущается ещё и инструментом. Кор помнит до сих пор.",
     "lat": 55.82087,
     "lon": 37.68857,
@@ -764,7 +764,7 @@ window.PLACES = [
       "музей",
       "выставка"
     ],
-    "yandex": "https://yandex.ru/maps/org/gosudarstvenny_nauchno_issledovatelskiy_muzey_arkhitektury_imeni_a_v_shchuseva/216214002632",
+    "yandex": "https://yandex.ru/maps/org/gosudarstvenny_nauchno_issledovatelskiy_muzey_arkhitektury_imeni_a_v_shchuseva/216214002632?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Выставка «Фёдор Шехтель» — одна из лучших в этом году. Ушла с тяжёлым сердцем: слишком много зданий осталось на бумаге.",
     "lat": 55.752576,
     "lon": 37.607104,
@@ -789,7 +789,7 @@ window.PLACES = [
     "tags": [
       "кафе"
     ],
-    "yandex": "https://yandex.ru/maps/org/bosco_cafe/1385668171",
+    "yandex": "https://yandex.ru/maps/org/bosco_cafe/1385668171?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Веранда у Красной площади, еду выносят всем сразу. Я следила за хлебной корзиной, иначе её уносят воробьи.",
     "lat": 55.754782,
     "lon": 37.620205,
@@ -815,7 +815,7 @@ window.PLACES = [
       "погулять",
       "музей"
     ],
-    "yandex": "https://yandex.ru/maps/org/usadba_staro_nikolskoye/171347549593",
+    "yandex": "https://yandex.ru/maps/org/usadba_staro_nikolskoye/171347549593?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Особняк восстановили после пожара, внутри музей КПК Китая. Рядом парк и церковь, где я встретила ласковую трёхцветную кошку.",
     "lat": 55.535727,
     "lon": 37.153967,
@@ -840,7 +840,7 @@ window.PLACES = [
     "tags": [
       "погулять"
     ],
-    "yandex": "https://yandex.ru/maps/org/zarechye/163370592762",
+    "yandex": "https://yandex.ru/maps/org/zarechye/163370592762?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Дикий берег Десны и две ротонды на острове. Для меня это готовые декорации для свиданий александровской эпохи.",
     "lat": 55.496538,
     "lon": 37.299947,
@@ -865,7 +865,7 @@ window.PLACES = [
     "tags": [
       "кафе"
     ],
-    "yandex": "https://yandex.ru/maps/org/rastus/85365050114",
+    "yandex": "https://yandex.ru/maps/org/rastus/85365050114?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Сказочный интерьер на пятёрку, сервис плохой: еды нет, на вопросы не отвечают. Ничего так и не попробовала.",
     "lat": 55.495061,
     "lon": 37.322942,
@@ -890,7 +890,7 @@ window.PLACES = [
     "tags": [
       "выставка"
     ],
-    "yandex": "https://yandex.ru/maps/org/gum/1331623198",
+    "yandex": "https://yandex.ru/maps/org/gum/1331623198?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Была на открытии фотовыставки студентов Амлаб, среди работ — снимок подруги. Смотреть лучше вживую, на 3-м этаже.",
     "lat": 55.754572,
     "lon": 37.621182,
@@ -915,7 +915,7 @@ window.PLACES = [
     "tags": [
       "кафе"
     ],
-    "yandex": "https://yandex.ru/maps/org/central_bistro/55148589245",
+    "yandex": "https://yandex.ru/maps/org/central_bistro/55148589245?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Завтрак в тихом переулке в центре, вкусно и красиво, ещё и жетон на фотобудку. Кафе украло сердечко.",
     "lat": 43.589249,
     "lon": 39.721788,
@@ -940,7 +940,7 @@ window.PLACES = [
     "tags": [
       "погулять"
     ],
-    "yandex": "https://yandex.ru/maps/org/villa_vera/23903172245",
+    "yandex": "https://yandex.ru/maps/org/villa_vera/23903172245?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Дача Мамонтовых в сосновом бору. Ворота закрыты, внутрь не попали, но здание живое и не разваливается.",
     "lat": 43.580996,
     "lon": 39.726071,
@@ -965,7 +965,7 @@ window.PLACES = [
     "tags": [
       "погулять"
     ],
-    "yandex": "https://yandex.ru/maps/org/dendrologicheskiy_park_i_villa_nadezhda/152563783005",
+    "yandex": "https://yandex.ru/maps/org/dendrologicheskiy_park_i_villa_nadezhda/152563783005?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Один из первых в личном топе садов: континенты растений, террасы, павлины и вид на море. Еду и воду брать с собой.",
     "lat": 43.570738,
     "lon": 39.742404,
@@ -990,7 +990,7 @@ window.PLACES = [
     "tags": [
       "погулять"
     ],
-    "yandex": "https://yandex.ru/maps/org/roza_pik_2320_m/166345133708",
+    "yandex": "https://yandex.ru/maps/org/roza_pik_2320_m/166345133708?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Море, снег на скалах и рыжий октябрьский лес в одной панораме. Единственный минус — поздно вышли, водопады уже закрывались.",
     "lat": 43.625196,
     "lon": 40.310076,
@@ -1015,7 +1015,7 @@ window.PLACES = [
     "tags": [
       "кафе"
     ],
-    "yandex": "https://yandex.ru/maps/org/surf_coffee/1635655629",
+    "yandex": "https://yandex.ru/maps/org/surf_coffee/1635655629?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Чай с миндальным пирогом после вершины. Серфов вокруг слишком много, но мне здесь вкусно, красиво, и бонусы правда работают.",
     "lat": 43.660636,
     "lon": 40.320132,
@@ -1040,7 +1040,7 @@ window.PLACES = [
     "tags": [
       "погулять"
     ],
-    "yandex": "https://yandex.ru/maps/org/vk_dom/103350088583",
+    "yandex": "https://yandex.ru/maps/org/vk_dom/103350088583?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Весь посёлок на велосипеде: Фишт, набережная, университет. От дождя спрятались в бесплатном коворкинге VK.",
     "lat": 43.40129,
     "lon": 39.947226,
@@ -1065,7 +1065,7 @@ window.PLACES = [
     "tags": [
       "кафе"
     ],
-    "yandex": "https://yandex.ru/maps/org/sorrento/25943411842",
+    "yandex": "https://yandex.ru/maps/org/sorrento/25943411842?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "После велодня — веранда на первой линии, лимончелло и паста, которую лепят сами. Сюда хочется вернуться.",
     "lat": 43.418466,
     "lon": 39.921432,
@@ -1090,7 +1090,7 @@ window.PLACES = [
     "tags": [
       "погулять"
     ],
-    "yandex": "https://yandex.ru/maps/org/priyut_vetrov_2256_m/93512868388",
+    "yandex": "https://yandex.ru/maps/org/priyut_vetrov_2256_m/93512868388?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Канатка Газпрома. Виды как с Розы Пик, только в дымке, и на станции я очень вовремя нашла лавочки и роллы.",
     "lat": 43.630095189,
     "lon": 40.295741129,
@@ -1115,7 +1115,7 @@ window.PLACES = [
     "tags": [
       "погулять"
     ],
-    "yandex": "https://yandex.ru/maps/org/pikhtovy_1660_m/200689955300",
+    "yandex": "https://yandex.ru/maps/org/pikhtovy_1660_m/200689955300?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Ниже Приюта ветров, но мне здесь не менее красиво. Канатка идёт над горной Олимпийской деревней, где тренируются лыжники.",
     "lat": 43.691735958,
     "lon": 40.34450025,
@@ -1169,7 +1169,7 @@ window.PLACES = [
     ],
     "lat": 55.770294,
     "lon": 37.564705,
-    "yandex": "https://yandex.ru/maps/org/tsentr_zotov/10799234896",
+    "yandex": "https://yandex.ru/maps/org/tsentr_zotov/10799234896?si=bwg3d75hv1mm6uzmzp3ny02p30",
     "summary": "Экспозиция про авангард на Мясницкой, 21 выстроена как комнаты дома — это зашло. Ольфакторная часть почти не сработала.",
     "image": "images/96.jpg"
   },
@@ -1871,10 +1871,60 @@ window.PLACES = [
     "tags": [
       "магазин"
     ],
-    "lat": 55.7491065,
-    "lon": 37.5918152,
+    "lat": 55.749381,
+    "lon": 37.591889,
     "yandex": "https://yandex.ru/maps/-/CXtdqL9T",
     "summary": "Моя подруга А.",
     "image": "images/483.jpg"
+  },
+  {
+    "id": "p-488",
+    "name": "Паркинг Галерея",
+    "status": "been",
+    "city": "Москва",
+    "visited": "2026-12-27",
+    "post": "https://t.me/ya_tam_byl/488",
+    "visits": [
+      {
+        "post": "https://t.me/ya_tam_byl/488",
+        "summary": "Были проекты, которые поразили меня оригинальностью: даже в темах, на которые, казалось, уже многое сказано, авторы нашли крючок, который цепляет.",
+        "visited": "2026-12-27",
+        "image": "images/488.jpg"
+      }
+    ],
+    "address": "ул. Варварка, 6, стр. 1, Москва",
+    "tags": [
+      "выставка"
+    ],
+    "lat": 55.751503,
+    "lon": 37.628784,
+    "yandex": "https://yandex.ru/maps/-/CXxJVWOb",
+    "summary": "Были проекты, которые поразили меня оригинальностью: даже в темах, на которые, казалось, уже многое сказано, авторы нашли крючок, который цепляет.",
+    "image": "images/488.jpg"
+  },
+  {
+    "id": "p-498",
+    "name": "Горнолыжный курорт Степаново",
+    "status": "been",
+    "city": "Подмосковье",
+    "visited": "2026-12-11",
+    "post": "https://t.me/ya_tam_byl/498",
+    "visits": [
+      {
+        "post": "https://t.me/ya_tam_byl/498",
+        "summary": "Чтобы кататься с удовольствием, а не страхом за жизнь свою и окружающих, с декабря начались мои тренировки на склонах Подмосковья. Для новичков больше подойдет соседний курорт Волен, именно там я в основном и занималась.",
+        "visited": "2026-12-11",
+        "image": "images/498.jpg"
+      }
+    ],
+    "address": "Московская область, Дмитровский муниципальный округ, горнолыжный курорт Степаново",
+    "tags": [
+      "спорт"
+    ],
+    "lat": 56.259955,
+    "lon": 37.429413,
+    "yandex": "https://yandex.ru/maps/org/gornolyzhny_kurort_stepanovo/1200892906?si=bwg3d75hv1mm6uzmzp3ny02p30",
+    "summary": "Чтобы кататься с удовольствием, а не страхом за жизнь свою и окружающих, с декабря начались мои тренировки на склонах Подмосковья. Для новичков больше подойдет соседний курорт Волен, именно там я в основном и занималась.",
+    "image": "images/498.jpg"
   }
 ];
